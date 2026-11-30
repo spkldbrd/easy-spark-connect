@@ -9,34 +9,90 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as WebRouteImport } from './routes/web'
+import { Route as VoipServicesRouteImport } from './routes/voip-services'
+import { Route as ThanksRouteImport } from './routes/thanks'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TechnologyRouteImport } from './routes/technology'
 import { Route as SplashtopRouteImport } from './routes/splashtop'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as SecureFormRouteImport } from './routes/secure-form'
+import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as RegistrationRouteImport } from './routes/registration'
 import { Route as RegisterRouteImport } from './routes/register'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PricingRouteImport } from './routes/pricing'
+import { Route as PaymentRouteImport } from './routes/payment'
 import { Route as PayRouteImport } from './routes/pay'
+import { Route as OnboardingFormRouteImport } from './routes/onboarding-form'
+import { Route as NewClientFormRouteImport } from './routes/new-client-form'
 import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
+import { Route as MediaRouteImport } from './routes/media'
+import { Route as ManagedServicesRouteImport } from './routes/managed-services'
 import { Route as ManagedItServicesRouteImport } from './routes/managed-it-services'
+import { Route as KeeperSetupGuideRouteImport } from './routes/keeper-setup-guide'
+import { Route as JoinRouteImport } from './routes/join'
+import { Route as HolidaysRouteImport } from './routes/holidays'
+import { Route as HaveIBeenHackedRouteImport } from './routes/have-i-been-hacked'
+import { Route as HaloCustomizationServicesRouteImport } from './routes/halo-customization-services'
 import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ComplianceRouteImport } from './routes/compliance'
+import { Route as CloudRouteImport } from './routes/cloud'
+import { Route as ChecklistRouteImport } from './routes/checklist'
+import { Route as CheckMyEmailComplianceRouteImport } from './routes/check-my-email-compliance'
+import { Route as BackupDrRouteImport } from './routes/backup-dr'
+import { Route as AttributionRouteImport } from './routes/attribution'
+import { Route as AlthouseAndMeadeRemoteWorkSurveyRouteImport } from './routes/althouse-and-meade-remote-work-survey'
 import { Route as AiSolutionsRouteImport } from './routes/ai-solutions'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as TagSplatRouteImport } from './routes/tag.$'
+import { Route as ServicesVoipServicesRouteImport } from './routes/services_.voip-services'
+import { Route as ServicesMediaRouteImport } from './routes/services_.media'
+import { Route as ServicesManagedServicesRouteImport } from './routes/services_.managed-services'
+import { Route as ServicesComplianceRouteImport } from './routes/services_.compliance'
+import { Route as ServicesCloudRouteImport } from './routes/services_.cloud'
+import { Route as ServicesBackupDrRouteImport } from './routes/services_.backup-dr'
 import { Route as LocationsSanLuisObispoRouteImport } from './routes/locations.san-luis-obispo'
 import { Route as LocationsPasoRoblesRouteImport } from './routes/locations.paso-robles'
 import { Route as LocationsAtascaderoRouteImport } from './routes/locations.atascadero'
 import { Route as LocationsArroyoGrandeRouteImport } from './routes/locations.arroyo-grande'
+import { Route as ChecklistPdfDownload2617RouteImport } from './routes/checklist_.pdf-download-2617'
 import { Route as CategorySplatRouteImport } from './routes/category.$'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as AuthorSplatRouteImport } from './routes/author.$'
+import { Route as ServicesBackupDrDigitalSignageBusinessSpaceRouteImport } from './routes/services_.backup-dr.digital-signage-business-space'
+import { Route as BlogTagSlugRouteImport } from './routes/blog.tag.$slug'
+import { Route as BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362RouteImport } from './routes/blog.microsoft-teams-end-user-training-video.microsoft-teams-720x362'
+import { Route as BlogCategorySlugRouteImport } from './routes/blog.category.$slug'
+import { Route as BlogAuthorSlugRouteImport } from './routes/blog.author.$slug'
 
+const WebRoute = WebRouteImport.update({
+  id: '/web',
+  path: '/web',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VoipServicesRoute = VoipServicesRouteImport.update({
+  id: '/voip-services',
+  path: '/voip-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThanksRoute = ThanksRouteImport.update({
+  id: '/thanks',
+  path: '/thanks',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TechnologyRoute = TechnologyRouteImport.update({
+  id: '/technology',
+  path: '/technology',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SplashtopRoute = SplashtopRouteImport.update({
@@ -47,6 +103,21 @@ const SplashtopRoute = SplashtopRouteImport.update({
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SecureFormRoute = SecureFormRouteImport.update({
+  id: '/secure-form',
+  path: '/secure-form',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReviewsRoute = ReviewsRouteImport.update({
+  id: '/reviews',
+  path: '/reviews',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RegistrationRoute = RegistrationRouteImport.update({
@@ -69,9 +140,24 @@ const PricingRoute = PricingRouteImport.update({
   path: '/pricing',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PaymentRoute = PaymentRouteImport.update({
+  id: '/payment',
+  path: '/payment',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PayRoute = PayRouteImport.update({
   id: '/pay',
   path: '/pay',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OnboardingFormRoute = OnboardingFormRouteImport.update({
+  id: '/onboarding-form',
+  path: '/onboarding-form',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewClientFormRoute = NewClientFormRouteImport.update({
+  id: '/new-client-form',
+  path: '/new-client-form',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Microsoft365Route = Microsoft365RouteImport.update({
@@ -79,11 +165,47 @@ const Microsoft365Route = Microsoft365RouteImport.update({
   path: '/microsoft-365',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MediaRoute = MediaRouteImport.update({
+  id: '/media',
+  path: '/media',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ManagedServicesRoute = ManagedServicesRouteImport.update({
+  id: '/managed-services',
+  path: '/managed-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ManagedItServicesRoute = ManagedItServicesRouteImport.update({
   id: '/managed-it-services',
   path: '/managed-it-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const KeeperSetupGuideRoute = KeeperSetupGuideRouteImport.update({
+  id: '/keeper-setup-guide',
+  path: '/keeper-setup-guide',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JoinRoute = JoinRouteImport.update({
+  id: '/join',
+  path: '/join',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HolidaysRoute = HolidaysRouteImport.update({
+  id: '/holidays',
+  path: '/holidays',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HaveIBeenHackedRoute = HaveIBeenHackedRouteImport.update({
+  id: '/have-i-been-hacked',
+  path: '/have-i-been-hacked',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HaloCustomizationServicesRoute =
+  HaloCustomizationServicesRouteImport.update({
+    id: '/halo-customization-services',
+    path: '/halo-customization-services',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CybersecurityRoute = CybersecurityRouteImport.update({
   id: '/cybersecurity',
   path: '/cybersecurity',
@@ -94,6 +216,42 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ComplianceRoute = ComplianceRouteImport.update({
+  id: '/compliance',
+  path: '/compliance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CloudRoute = CloudRouteImport.update({
+  id: '/cloud',
+  path: '/cloud',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChecklistRoute = ChecklistRouteImport.update({
+  id: '/checklist',
+  path: '/checklist',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CheckMyEmailComplianceRoute = CheckMyEmailComplianceRouteImport.update({
+  id: '/check-my-email-compliance',
+  path: '/check-my-email-compliance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BackupDrRoute = BackupDrRouteImport.update({
+  id: '/backup-dr',
+  path: '/backup-dr',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AttributionRoute = AttributionRouteImport.update({
+  id: '/attribution',
+  path: '/attribution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlthouseAndMeadeRemoteWorkSurveyRoute =
+  AlthouseAndMeadeRemoteWorkSurveyRouteImport.update({
+    id: '/althouse-and-meade-remote-work-survey',
+    path: '/althouse-and-meade-remote-work-survey',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AiSolutionsRoute = AiSolutionsRouteImport.update({
   id: '/ai-solutions',
   path: '/ai-solutions',
@@ -119,6 +277,36 @@ const TagSplatRoute = TagSplatRouteImport.update({
   path: '/tag/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesVoipServicesRoute = ServicesVoipServicesRouteImport.update({
+  id: '/services_/voip-services',
+  path: '/services/voip-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesMediaRoute = ServicesMediaRouteImport.update({
+  id: '/services_/media',
+  path: '/services/media',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesManagedServicesRoute = ServicesManagedServicesRouteImport.update({
+  id: '/services_/managed-services',
+  path: '/services/managed-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesComplianceRoute = ServicesComplianceRouteImport.update({
+  id: '/services_/compliance',
+  path: '/services/compliance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesCloudRoute = ServicesCloudRouteImport.update({
+  id: '/services_/cloud',
+  path: '/services/cloud',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesBackupDrRoute = ServicesBackupDrRouteImport.update({
+  id: '/services_/backup-dr',
+  path: '/services/backup-dr',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsSanLuisObispoRoute = LocationsSanLuisObispoRouteImport.update({
   id: '/locations/san-luis-obispo',
   path: '/locations/san-luis-obispo',
@@ -139,6 +327,12 @@ const LocationsArroyoGrandeRoute = LocationsArroyoGrandeRouteImport.update({
   path: '/locations/arroyo-grande',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ChecklistPdfDownload2617Route =
+  ChecklistPdfDownload2617RouteImport.update({
+    id: '/checklist_/pdf-download-2617',
+    path: '/checklist/pdf-download-2617',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CategorySplatRoute = CategorySplatRouteImport.update({
   id: '/category/$',
   path: '/category/$',
@@ -154,85 +348,222 @@ const AuthorSplatRoute = AuthorSplatRouteImport.update({
   path: '/author/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesBackupDrDigitalSignageBusinessSpaceRoute =
+  ServicesBackupDrDigitalSignageBusinessSpaceRouteImport.update({
+    id: '/digital-signage-business-space',
+    path: '/digital-signage-business-space',
+    getParentRoute: () => ServicesBackupDrRoute,
+  } as any)
+const BlogTagSlugRoute = BlogTagSlugRouteImport.update({
+  id: '/blog/tag/$slug',
+  path: '/blog/tag/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route =
+  BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362RouteImport.update(
+    {
+      id: '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362',
+      path: '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362',
+      getParentRoute: () => rootRouteImport,
+    } as any,
+  )
+const BlogCategorySlugRoute = BlogCategorySlugRouteImport.update({
+  id: '/blog/category/$slug',
+  path: '/blog/category/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogAuthorSlugRoute = BlogAuthorSlugRouteImport.update({
+  id: '/blog/author/$slug',
+  path: '/blog/author/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/ai-solutions': typeof AiSolutionsRoute
+  '/althouse-and-meade-remote-work-survey': typeof AlthouseAndMeadeRemoteWorkSurveyRoute
+  '/attribution': typeof AttributionRoute
+  '/backup-dr': typeof BackupDrRoute
+  '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
+  '/checklist': typeof ChecklistRoute
+  '/cloud': typeof CloudRoute
+  '/compliance': typeof ComplianceRoute
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
+  '/halo-customization-services': typeof HaloCustomizationServicesRoute
+  '/have-i-been-hacked': typeof HaveIBeenHackedRoute
+  '/holidays': typeof HolidaysRoute
+  '/join': typeof JoinRoute
+  '/keeper-setup-guide': typeof KeeperSetupGuideRoute
   '/managed-it-services': typeof ManagedItServicesRoute
+  '/managed-services': typeof ManagedServicesRoute
+  '/media': typeof MediaRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/new-client-form': typeof NewClientFormRoute
+  '/onboarding-form': typeof OnboardingFormRoute
   '/pay': typeof PayRoute
+  '/payment': typeof PaymentRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/register': typeof RegisterRoute
   '/registration': typeof RegistrationRoute
+  '/reviews': typeof ReviewsRoute
+  '/secure-form': typeof SecureFormRoute
+  '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
+  '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
+  '/thanks': typeof ThanksRoute
+  '/voip-services': typeof VoipServicesRoute
+  '/web': typeof WebRoute
   '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$': typeof CategorySplatRoute
+  '/checklist/pdf-download-2617': typeof ChecklistPdfDownload2617Route
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
+  '/services/cloud': typeof ServicesCloudRoute
+  '/services/compliance': typeof ServicesComplianceRoute
+  '/services/managed-services': typeof ServicesManagedServicesRoute
+  '/services/media': typeof ServicesMediaRoute
+  '/services/voip-services': typeof ServicesVoipServicesRoute
   '/tag/$': typeof TagSplatRoute
   '/blog/': typeof BlogIndexRoute
+  '/blog/author/$slug': typeof BlogAuthorSlugRoute
+  '/blog/category/$slug': typeof BlogCategorySlugRoute
+  '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362': typeof BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route
+  '/blog/tag/$slug': typeof BlogTagSlugRoute
+  '/services/backup-dr/digital-signage-business-space': typeof ServicesBackupDrDigitalSignageBusinessSpaceRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/ai-solutions': typeof AiSolutionsRoute
+  '/althouse-and-meade-remote-work-survey': typeof AlthouseAndMeadeRemoteWorkSurveyRoute
+  '/attribution': typeof AttributionRoute
+  '/backup-dr': typeof BackupDrRoute
+  '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
+  '/checklist': typeof ChecklistRoute
+  '/cloud': typeof CloudRoute
+  '/compliance': typeof ComplianceRoute
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
+  '/halo-customization-services': typeof HaloCustomizationServicesRoute
+  '/have-i-been-hacked': typeof HaveIBeenHackedRoute
+  '/holidays': typeof HolidaysRoute
+  '/join': typeof JoinRoute
+  '/keeper-setup-guide': typeof KeeperSetupGuideRoute
   '/managed-it-services': typeof ManagedItServicesRoute
+  '/managed-services': typeof ManagedServicesRoute
+  '/media': typeof MediaRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/new-client-form': typeof NewClientFormRoute
+  '/onboarding-form': typeof OnboardingFormRoute
   '/pay': typeof PayRoute
+  '/payment': typeof PaymentRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/register': typeof RegisterRoute
   '/registration': typeof RegistrationRoute
+  '/reviews': typeof ReviewsRoute
+  '/secure-form': typeof SecureFormRoute
+  '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
+  '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
+  '/thanks': typeof ThanksRoute
+  '/voip-services': typeof VoipServicesRoute
+  '/web': typeof WebRoute
   '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$': typeof CategorySplatRoute
+  '/checklist/pdf-download-2617': typeof ChecklistPdfDownload2617Route
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
+  '/services/cloud': typeof ServicesCloudRoute
+  '/services/compliance': typeof ServicesComplianceRoute
+  '/services/managed-services': typeof ServicesManagedServicesRoute
+  '/services/media': typeof ServicesMediaRoute
+  '/services/voip-services': typeof ServicesVoipServicesRoute
   '/tag/$': typeof TagSplatRoute
   '/blog': typeof BlogIndexRoute
+  '/blog/author/$slug': typeof BlogAuthorSlugRoute
+  '/blog/category/$slug': typeof BlogCategorySlugRoute
+  '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362': typeof BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route
+  '/blog/tag/$slug': typeof BlogTagSlugRoute
+  '/services/backup-dr/digital-signage-business-space': typeof ServicesBackupDrDigitalSignageBusinessSpaceRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/ai-solutions': typeof AiSolutionsRoute
+  '/althouse-and-meade-remote-work-survey': typeof AlthouseAndMeadeRemoteWorkSurveyRoute
+  '/attribution': typeof AttributionRoute
+  '/backup-dr': typeof BackupDrRoute
+  '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
+  '/checklist': typeof ChecklistRoute
+  '/cloud': typeof CloudRoute
+  '/compliance': typeof ComplianceRoute
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
+  '/halo-customization-services': typeof HaloCustomizationServicesRoute
+  '/have-i-been-hacked': typeof HaveIBeenHackedRoute
+  '/holidays': typeof HolidaysRoute
+  '/join': typeof JoinRoute
+  '/keeper-setup-guide': typeof KeeperSetupGuideRoute
   '/managed-it-services': typeof ManagedItServicesRoute
+  '/managed-services': typeof ManagedServicesRoute
+  '/media': typeof MediaRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/new-client-form': typeof NewClientFormRoute
+  '/onboarding-form': typeof OnboardingFormRoute
   '/pay': typeof PayRoute
+  '/payment': typeof PaymentRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/register': typeof RegisterRoute
   '/registration': typeof RegistrationRoute
+  '/reviews': typeof ReviewsRoute
+  '/secure-form': typeof SecureFormRoute
+  '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
+  '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
+  '/thanks': typeof ThanksRoute
+  '/voip-services': typeof VoipServicesRoute
+  '/web': typeof WebRoute
   '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$': typeof CategorySplatRoute
+  '/checklist_/pdf-download-2617': typeof ChecklistPdfDownload2617Route
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/services_/backup-dr': typeof ServicesBackupDrRouteWithChildren
+  '/services_/cloud': typeof ServicesCloudRoute
+  '/services_/compliance': typeof ServicesComplianceRoute
+  '/services_/managed-services': typeof ServicesManagedServicesRoute
+  '/services_/media': typeof ServicesMediaRoute
+  '/services_/voip-services': typeof ServicesVoipServicesRoute
   '/tag/$': typeof TagSplatRoute
   '/blog/': typeof BlogIndexRoute
+  '/blog/author/$slug': typeof BlogAuthorSlugRoute
+  '/blog/category/$slug': typeof BlogCategorySlugRoute
+  '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362': typeof BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route
+  '/blog/tag/$slug': typeof BlogTagSlugRoute
+  '/services_/backup-dr/digital-signage-business-space': typeof ServicesBackupDrDigitalSignageBusinessSpaceRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -240,115 +571,286 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/ai-solutions'
+    | '/althouse-and-meade-remote-work-survey'
+    | '/attribution'
+    | '/backup-dr'
+    | '/check-my-email-compliance'
+    | '/checklist'
+    | '/cloud'
+    | '/compliance'
     | '/contact'
     | '/cybersecurity'
+    | '/halo-customization-services'
+    | '/have-i-been-hacked'
+    | '/holidays'
+    | '/join'
+    | '/keeper-setup-guide'
     | '/managed-it-services'
+    | '/managed-services'
+    | '/media'
     | '/microsoft-365'
+    | '/new-client-form'
+    | '/onboarding-form'
     | '/pay'
+    | '/payment'
     | '/pricing'
     | '/privacy'
     | '/register'
     | '/registration'
+    | '/reviews'
+    | '/secure-form'
+    | '/services'
     | '/sitemap.xml'
     | '/splashtop'
+    | '/technology'
     | '/terms'
+    | '/thanks'
+    | '/voip-services'
+    | '/web'
     | '/author/$'
     | '/blog/$slug'
     | '/category/$'
+    | '/checklist/pdf-download-2617'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/services/backup-dr'
+    | '/services/cloud'
+    | '/services/compliance'
+    | '/services/managed-services'
+    | '/services/media'
+    | '/services/voip-services'
     | '/tag/$'
     | '/blog/'
+    | '/blog/author/$slug'
+    | '/blog/category/$slug'
+    | '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362'
+    | '/blog/tag/$slug'
+    | '/services/backup-dr/digital-signage-business-space'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
     | '/ai-solutions'
+    | '/althouse-and-meade-remote-work-survey'
+    | '/attribution'
+    | '/backup-dr'
+    | '/check-my-email-compliance'
+    | '/checklist'
+    | '/cloud'
+    | '/compliance'
     | '/contact'
     | '/cybersecurity'
+    | '/halo-customization-services'
+    | '/have-i-been-hacked'
+    | '/holidays'
+    | '/join'
+    | '/keeper-setup-guide'
     | '/managed-it-services'
+    | '/managed-services'
+    | '/media'
     | '/microsoft-365'
+    | '/new-client-form'
+    | '/onboarding-form'
     | '/pay'
+    | '/payment'
     | '/pricing'
     | '/privacy'
     | '/register'
     | '/registration'
+    | '/reviews'
+    | '/secure-form'
+    | '/services'
     | '/sitemap.xml'
     | '/splashtop'
+    | '/technology'
     | '/terms'
+    | '/thanks'
+    | '/voip-services'
+    | '/web'
     | '/author/$'
     | '/blog/$slug'
     | '/category/$'
+    | '/checklist/pdf-download-2617'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/services/backup-dr'
+    | '/services/cloud'
+    | '/services/compliance'
+    | '/services/managed-services'
+    | '/services/media'
+    | '/services/voip-services'
     | '/tag/$'
     | '/blog'
+    | '/blog/author/$slug'
+    | '/blog/category/$slug'
+    | '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362'
+    | '/blog/tag/$slug'
+    | '/services/backup-dr/digital-signage-business-space'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/ai-solutions'
+    | '/althouse-and-meade-remote-work-survey'
+    | '/attribution'
+    | '/backup-dr'
+    | '/check-my-email-compliance'
+    | '/checklist'
+    | '/cloud'
+    | '/compliance'
     | '/contact'
     | '/cybersecurity'
+    | '/halo-customization-services'
+    | '/have-i-been-hacked'
+    | '/holidays'
+    | '/join'
+    | '/keeper-setup-guide'
     | '/managed-it-services'
+    | '/managed-services'
+    | '/media'
     | '/microsoft-365'
+    | '/new-client-form'
+    | '/onboarding-form'
     | '/pay'
+    | '/payment'
     | '/pricing'
     | '/privacy'
     | '/register'
     | '/registration'
+    | '/reviews'
+    | '/secure-form'
+    | '/services'
     | '/sitemap.xml'
     | '/splashtop'
+    | '/technology'
     | '/terms'
+    | '/thanks'
+    | '/voip-services'
+    | '/web'
     | '/author/$'
     | '/blog/$slug'
     | '/category/$'
+    | '/checklist_/pdf-download-2617'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/services_/backup-dr'
+    | '/services_/cloud'
+    | '/services_/compliance'
+    | '/services_/managed-services'
+    | '/services_/media'
+    | '/services_/voip-services'
     | '/tag/$'
     | '/blog/'
+    | '/blog/author/$slug'
+    | '/blog/category/$slug'
+    | '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362'
+    | '/blog/tag/$slug'
+    | '/services_/backup-dr/digital-signage-business-space'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AiSolutionsRoute: typeof AiSolutionsRoute
+  AlthouseAndMeadeRemoteWorkSurveyRoute: typeof AlthouseAndMeadeRemoteWorkSurveyRoute
+  AttributionRoute: typeof AttributionRoute
+  BackupDrRoute: typeof BackupDrRoute
+  CheckMyEmailComplianceRoute: typeof CheckMyEmailComplianceRoute
+  ChecklistRoute: typeof ChecklistRoute
+  CloudRoute: typeof CloudRoute
+  ComplianceRoute: typeof ComplianceRoute
   ContactRoute: typeof ContactRoute
   CybersecurityRoute: typeof CybersecurityRoute
+  HaloCustomizationServicesRoute: typeof HaloCustomizationServicesRoute
+  HaveIBeenHackedRoute: typeof HaveIBeenHackedRoute
+  HolidaysRoute: typeof HolidaysRoute
+  JoinRoute: typeof JoinRoute
+  KeeperSetupGuideRoute: typeof KeeperSetupGuideRoute
   ManagedItServicesRoute: typeof ManagedItServicesRoute
+  ManagedServicesRoute: typeof ManagedServicesRoute
+  MediaRoute: typeof MediaRoute
   Microsoft365Route: typeof Microsoft365Route
+  NewClientFormRoute: typeof NewClientFormRoute
+  OnboardingFormRoute: typeof OnboardingFormRoute
   PayRoute: typeof PayRoute
+  PaymentRoute: typeof PaymentRoute
   PricingRoute: typeof PricingRoute
   PrivacyRoute: typeof PrivacyRoute
   RegisterRoute: typeof RegisterRoute
   RegistrationRoute: typeof RegistrationRoute
+  ReviewsRoute: typeof ReviewsRoute
+  SecureFormRoute: typeof SecureFormRoute
+  ServicesRoute: typeof ServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SplashtopRoute: typeof SplashtopRoute
+  TechnologyRoute: typeof TechnologyRoute
   TermsRoute: typeof TermsRoute
+  ThanksRoute: typeof ThanksRoute
+  VoipServicesRoute: typeof VoipServicesRoute
+  WebRoute: typeof WebRoute
   AuthorSplatRoute: typeof AuthorSplatRoute
   BlogSlugRoute: typeof BlogSlugRoute
   CategorySplatRoute: typeof CategorySplatRoute
+  ChecklistPdfDownload2617Route: typeof ChecklistPdfDownload2617Route
   LocationsArroyoGrandeRoute: typeof LocationsArroyoGrandeRoute
   LocationsAtascaderoRoute: typeof LocationsAtascaderoRoute
   LocationsPasoRoblesRoute: typeof LocationsPasoRoblesRoute
   LocationsSanLuisObispoRoute: typeof LocationsSanLuisObispoRoute
+  ServicesBackupDrRoute: typeof ServicesBackupDrRouteWithChildren
+  ServicesCloudRoute: typeof ServicesCloudRoute
+  ServicesComplianceRoute: typeof ServicesComplianceRoute
+  ServicesManagedServicesRoute: typeof ServicesManagedServicesRoute
+  ServicesMediaRoute: typeof ServicesMediaRoute
+  ServicesVoipServicesRoute: typeof ServicesVoipServicesRoute
   TagSplatRoute: typeof TagSplatRoute
   BlogIndexRoute: typeof BlogIndexRoute
+  BlogAuthorSlugRoute: typeof BlogAuthorSlugRoute
+  BlogCategorySlugRoute: typeof BlogCategorySlugRoute
+  BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route: typeof BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route
+  BlogTagSlugRoute: typeof BlogTagSlugRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/web': {
+      id: '/web'
+      path: '/web'
+      fullPath: '/web'
+      preLoaderRoute: typeof WebRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/voip-services': {
+      id: '/voip-services'
+      path: '/voip-services'
+      fullPath: '/voip-services'
+      preLoaderRoute: typeof VoipServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/thanks': {
+      id: '/thanks'
+      path: '/thanks'
+      fullPath: '/thanks'
+      preLoaderRoute: typeof ThanksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/terms': {
       id: '/terms'
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/technology': {
+      id: '/technology'
+      path: '/technology'
+      fullPath: '/technology'
+      preLoaderRoute: typeof TechnologyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/splashtop': {
@@ -363,6 +865,27 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/secure-form': {
+      id: '/secure-form'
+      path: '/secure-form'
+      fullPath: '/secure-form'
+      preLoaderRoute: typeof SecureFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reviews': {
+      id: '/reviews'
+      path: '/reviews'
+      fullPath: '/reviews'
+      preLoaderRoute: typeof ReviewsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/registration': {
@@ -393,11 +916,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PricingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/payment': {
+      id: '/payment'
+      path: '/payment'
+      fullPath: '/payment'
+      preLoaderRoute: typeof PaymentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pay': {
       id: '/pay'
       path: '/pay'
       fullPath: '/pay'
       preLoaderRoute: typeof PayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/onboarding-form': {
+      id: '/onboarding-form'
+      path: '/onboarding-form'
+      fullPath: '/onboarding-form'
+      preLoaderRoute: typeof OnboardingFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/new-client-form': {
+      id: '/new-client-form'
+      path: '/new-client-form'
+      fullPath: '/new-client-form'
+      preLoaderRoute: typeof NewClientFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/microsoft-365': {
@@ -407,11 +951,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Microsoft365RouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/media': {
+      id: '/media'
+      path: '/media'
+      fullPath: '/media'
+      preLoaderRoute: typeof MediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/managed-services': {
+      id: '/managed-services'
+      path: '/managed-services'
+      fullPath: '/managed-services'
+      preLoaderRoute: typeof ManagedServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/managed-it-services': {
       id: '/managed-it-services'
       path: '/managed-it-services'
       fullPath: '/managed-it-services'
       preLoaderRoute: typeof ManagedItServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/keeper-setup-guide': {
+      id: '/keeper-setup-guide'
+      path: '/keeper-setup-guide'
+      fullPath: '/keeper-setup-guide'
+      preLoaderRoute: typeof KeeperSetupGuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/join': {
+      id: '/join'
+      path: '/join'
+      fullPath: '/join'
+      preLoaderRoute: typeof JoinRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/holidays': {
+      id: '/holidays'
+      path: '/holidays'
+      fullPath: '/holidays'
+      preLoaderRoute: typeof HolidaysRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/have-i-been-hacked': {
+      id: '/have-i-been-hacked'
+      path: '/have-i-been-hacked'
+      fullPath: '/have-i-been-hacked'
+      preLoaderRoute: typeof HaveIBeenHackedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/halo-customization-services': {
+      id: '/halo-customization-services'
+      path: '/halo-customization-services'
+      fullPath: '/halo-customization-services'
+      preLoaderRoute: typeof HaloCustomizationServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cybersecurity': {
@@ -426,6 +1019,55 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compliance': {
+      id: '/compliance'
+      path: '/compliance'
+      fullPath: '/compliance'
+      preLoaderRoute: typeof ComplianceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cloud': {
+      id: '/cloud'
+      path: '/cloud'
+      fullPath: '/cloud'
+      preLoaderRoute: typeof CloudRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/checklist': {
+      id: '/checklist'
+      path: '/checklist'
+      fullPath: '/checklist'
+      preLoaderRoute: typeof ChecklistRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/check-my-email-compliance': {
+      id: '/check-my-email-compliance'
+      path: '/check-my-email-compliance'
+      fullPath: '/check-my-email-compliance'
+      preLoaderRoute: typeof CheckMyEmailComplianceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/backup-dr': {
+      id: '/backup-dr'
+      path: '/backup-dr'
+      fullPath: '/backup-dr'
+      preLoaderRoute: typeof BackupDrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/attribution': {
+      id: '/attribution'
+      path: '/attribution'
+      fullPath: '/attribution'
+      preLoaderRoute: typeof AttributionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/althouse-and-meade-remote-work-survey': {
+      id: '/althouse-and-meade-remote-work-survey'
+      path: '/althouse-and-meade-remote-work-survey'
+      fullPath: '/althouse-and-meade-remote-work-survey'
+      preLoaderRoute: typeof AlthouseAndMeadeRemoteWorkSurveyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ai-solutions': {
@@ -463,6 +1105,48 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TagSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services_/voip-services': {
+      id: '/services_/voip-services'
+      path: '/services/voip-services'
+      fullPath: '/services/voip-services'
+      preLoaderRoute: typeof ServicesVoipServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/media': {
+      id: '/services_/media'
+      path: '/services/media'
+      fullPath: '/services/media'
+      preLoaderRoute: typeof ServicesMediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/managed-services': {
+      id: '/services_/managed-services'
+      path: '/services/managed-services'
+      fullPath: '/services/managed-services'
+      preLoaderRoute: typeof ServicesManagedServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/compliance': {
+      id: '/services_/compliance'
+      path: '/services/compliance'
+      fullPath: '/services/compliance'
+      preLoaderRoute: typeof ServicesComplianceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/cloud': {
+      id: '/services_/cloud'
+      path: '/services/cloud'
+      fullPath: '/services/cloud'
+      preLoaderRoute: typeof ServicesCloudRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/backup-dr': {
+      id: '/services_/backup-dr'
+      path: '/services/backup-dr'
+      fullPath: '/services/backup-dr'
+      preLoaderRoute: typeof ServicesBackupDrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/san-luis-obispo': {
       id: '/locations/san-luis-obispo'
       path: '/locations/san-luis-obispo'
@@ -491,6 +1175,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsArroyoGrandeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/checklist_/pdf-download-2617': {
+      id: '/checklist_/pdf-download-2617'
+      path: '/checklist/pdf-download-2617'
+      fullPath: '/checklist/pdf-download-2617'
+      preLoaderRoute: typeof ChecklistPdfDownload2617RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/category/$': {
       id: '/category/$'
       path: '/category/$'
@@ -512,34 +1203,117 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthorSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services_/backup-dr/digital-signage-business-space': {
+      id: '/services_/backup-dr/digital-signage-business-space'
+      path: '/digital-signage-business-space'
+      fullPath: '/services/backup-dr/digital-signage-business-space'
+      preLoaderRoute: typeof ServicesBackupDrDigitalSignageBusinessSpaceRouteImport
+      parentRoute: typeof ServicesBackupDrRoute
+    }
+    '/blog/tag/$slug': {
+      id: '/blog/tag/$slug'
+      path: '/blog/tag/$slug'
+      fullPath: '/blog/tag/$slug'
+      preLoaderRoute: typeof BlogTagSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362': {
+      id: '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362'
+      path: '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362'
+      fullPath: '/blog/microsoft-teams-end-user-training-video/microsoft-teams-720x362'
+      preLoaderRoute: typeof BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/category/$slug': {
+      id: '/blog/category/$slug'
+      path: '/blog/category/$slug'
+      fullPath: '/blog/category/$slug'
+      preLoaderRoute: typeof BlogCategorySlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/author/$slug': {
+      id: '/blog/author/$slug'
+      path: '/blog/author/$slug'
+      fullPath: '/blog/author/$slug'
+      preLoaderRoute: typeof BlogAuthorSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
+
+interface ServicesBackupDrRouteChildren {
+  ServicesBackupDrDigitalSignageBusinessSpaceRoute: typeof ServicesBackupDrDigitalSignageBusinessSpaceRoute
+}
+
+const ServicesBackupDrRouteChildren: ServicesBackupDrRouteChildren = {
+  ServicesBackupDrDigitalSignageBusinessSpaceRoute:
+    ServicesBackupDrDigitalSignageBusinessSpaceRoute,
+}
+
+const ServicesBackupDrRouteWithChildren =
+  ServicesBackupDrRoute._addFileChildren(ServicesBackupDrRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AiSolutionsRoute: AiSolutionsRoute,
+  AlthouseAndMeadeRemoteWorkSurveyRoute: AlthouseAndMeadeRemoteWorkSurveyRoute,
+  AttributionRoute: AttributionRoute,
+  BackupDrRoute: BackupDrRoute,
+  CheckMyEmailComplianceRoute: CheckMyEmailComplianceRoute,
+  ChecklistRoute: ChecklistRoute,
+  CloudRoute: CloudRoute,
+  ComplianceRoute: ComplianceRoute,
   ContactRoute: ContactRoute,
   CybersecurityRoute: CybersecurityRoute,
+  HaloCustomizationServicesRoute: HaloCustomizationServicesRoute,
+  HaveIBeenHackedRoute: HaveIBeenHackedRoute,
+  HolidaysRoute: HolidaysRoute,
+  JoinRoute: JoinRoute,
+  KeeperSetupGuideRoute: KeeperSetupGuideRoute,
   ManagedItServicesRoute: ManagedItServicesRoute,
+  ManagedServicesRoute: ManagedServicesRoute,
+  MediaRoute: MediaRoute,
   Microsoft365Route: Microsoft365Route,
+  NewClientFormRoute: NewClientFormRoute,
+  OnboardingFormRoute: OnboardingFormRoute,
   PayRoute: PayRoute,
+  PaymentRoute: PaymentRoute,
   PricingRoute: PricingRoute,
   PrivacyRoute: PrivacyRoute,
   RegisterRoute: RegisterRoute,
   RegistrationRoute: RegistrationRoute,
+  ReviewsRoute: ReviewsRoute,
+  SecureFormRoute: SecureFormRoute,
+  ServicesRoute: ServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SplashtopRoute: SplashtopRoute,
+  TechnologyRoute: TechnologyRoute,
   TermsRoute: TermsRoute,
+  ThanksRoute: ThanksRoute,
+  VoipServicesRoute: VoipServicesRoute,
+  WebRoute: WebRoute,
   AuthorSplatRoute: AuthorSplatRoute,
   BlogSlugRoute: BlogSlugRoute,
   CategorySplatRoute: CategorySplatRoute,
+  ChecklistPdfDownload2617Route: ChecklistPdfDownload2617Route,
   LocationsArroyoGrandeRoute: LocationsArroyoGrandeRoute,
   LocationsAtascaderoRoute: LocationsAtascaderoRoute,
   LocationsPasoRoblesRoute: LocationsPasoRoblesRoute,
   LocationsSanLuisObispoRoute: LocationsSanLuisObispoRoute,
+  ServicesBackupDrRoute: ServicesBackupDrRouteWithChildren,
+  ServicesCloudRoute: ServicesCloudRoute,
+  ServicesComplianceRoute: ServicesComplianceRoute,
+  ServicesManagedServicesRoute: ServicesManagedServicesRoute,
+  ServicesMediaRoute: ServicesMediaRoute,
+  ServicesVoipServicesRoute: ServicesVoipServicesRoute,
   TagSplatRoute: TagSplatRoute,
   BlogIndexRoute: BlogIndexRoute,
+  BlogAuthorSlugRoute: BlogAuthorSlugRoute,
+  BlogCategorySlugRoute: BlogCategorySlugRoute,
+  BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route:
+    BlogMicrosoftTeamsEndUserTrainingVideoMicrosoftTeams720x362Route,
+  BlogTagSlugRoute: BlogTagSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

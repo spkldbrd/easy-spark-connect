@@ -9,3 +9,4 @@ roadmap.md
 - [x] Add Microsoft 365, cybersecurity, Arroyo Grande, privacy, and terms pages
 - [x] Add registration redirects and update internal links, sitemap, and llms.txt
 - [x] Add guarded GA4 lead, phone, email, and CTA events; verify this draft without publishing (form delivery simulated locally; no real emails sent)
+- [x] Add legacy WordPress page/archive 301 redirects; all 57 tests pass, curl confirms GET/HEAD and trailing-slash 301s plus unchanged current pages; nothing published.
