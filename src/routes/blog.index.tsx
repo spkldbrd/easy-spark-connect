@@ -1,16 +1,18 @@
-import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site/SiteShell";
 import { buildSeo } from "@/lib/seo";
 import { fetchPosts, featuredImage, stripHtml, formatDate, type WPPost } from "@/lib/wp";
 import { z } from "zod";
 
 const searchSchema = z.object({
-  page: z.coerce.number().int().min(1).max(500).optional().default(1),
+  // No default: a missing `page` must leave the URL as /blog (a default makes
+  // the router rewrite /blog -> /blog?page=1 with a 307).
+  page: z.coerce.number().int().min(1).max(500).optional(),
 });
 
 export const Route = createFileRoute("/blog/")({
   validateSearch: searchSchema,
-  loaderDeps: ({ search: { page } }) => ({ page }),
+  loaderDeps: ({ search }) => ({ page: search.page ?? 1 }),
   loader: async ({ deps }) => ({ ...(await fetchPosts(deps.page, 12)), page: deps.page }),
   head: ({ loaderData }) => {
     const page = loaderData?.page ?? 1;
@@ -35,7 +37,10 @@ export const Route = createFileRoute("/blog/")({
 
 function BlogIndex() {
   const { posts, totalPages } = Route.useLoaderData();
-  const { page } = Route.useSearch();
+  const search = Route.useSearch();
+  const page = search.page ?? 1;
+  // Page 1 must be a clean /blog with no query string.
+  const pageSearch = (n: number) => (n > 1 ? { page: n } : undefined);
 
   return (
     <SiteShell overDark={false}>
@@ -72,7 +77,7 @@ function BlogIndex() {
               {page > 1 && (
                 <Link
                   to="/blog"
-                  search={{ page: page - 1 }}
+                  search={pageSearch(page - 1)}
                   className="rounded-full border border-border px-5 py-2 text-sm font-medium hover:bg-surface"
                 >
                   ← Newer
@@ -84,7 +89,7 @@ function BlogIndex() {
               {page < totalPages && (
                 <Link
                   to="/blog"
-                  search={{ page: page + 1 }}
+                  search={pageSearch(page + 1)}
                   className="rounded-full border border-border px-5 py-2 text-sm font-medium hover:bg-surface"
                 >
                   Older →
