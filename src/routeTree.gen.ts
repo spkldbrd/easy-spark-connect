@@ -25,11 +25,14 @@ import { Route as AiSolutionsRouteImport } from './routes/ai-solutions'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as TagSplatRouteImport } from './routes/tag.$'
 import { Route as LocationsSanLuisObispoRouteImport } from './routes/locations.san-luis-obispo'
 import { Route as LocationsPasoRoblesRouteImport } from './routes/locations.paso-robles'
 import { Route as LocationsAtascaderoRouteImport } from './routes/locations.atascadero'
 import { Route as LocationsArroyoGrandeRouteImport } from './routes/locations.arroyo-grande'
+import { Route as CategorySplatRouteImport } from './routes/category.$'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as AuthorSplatRouteImport } from './routes/author.$'
 
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
@@ -111,6 +114,11 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
   path: '/blog/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TagSplatRoute = TagSplatRouteImport.update({
+  id: '/tag/$',
+  path: '/tag/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsSanLuisObispoRoute = LocationsSanLuisObispoRouteImport.update({
   id: '/locations/san-luis-obispo',
   path: '/locations/san-luis-obispo',
@@ -131,9 +139,19 @@ const LocationsArroyoGrandeRoute = LocationsArroyoGrandeRouteImport.update({
   path: '/locations/arroyo-grande',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CategorySplatRoute = CategorySplatRouteImport.update({
+  id: '/category/$',
+  path: '/category/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogSlugRoute = BlogSlugRouteImport.update({
   id: '/blog/$slug',
   path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthorSplatRoute = AuthorSplatRouteImport.update({
+  id: '/author/$',
+  path: '/author/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -153,11 +171,14 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
   '/terms': typeof TermsRoute
+  '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/category/$': typeof CategorySplatRoute
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/tag/$': typeof TagSplatRoute
   '/blog/': typeof BlogIndexRoute
 }
 export interface FileRoutesByTo {
@@ -176,11 +197,14 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
   '/terms': typeof TermsRoute
+  '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/category/$': typeof CategorySplatRoute
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/tag/$': typeof TagSplatRoute
   '/blog': typeof BlogIndexRoute
 }
 export interface FileRoutesById {
@@ -200,11 +224,14 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
   '/terms': typeof TermsRoute
+  '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/category/$': typeof CategorySplatRoute
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/tag/$': typeof TagSplatRoute
   '/blog/': typeof BlogIndexRoute
 }
 export interface FileRouteTypes {
@@ -225,11 +252,14 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/splashtop'
     | '/terms'
+    | '/author/$'
     | '/blog/$slug'
+    | '/category/$'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/tag/$'
     | '/blog/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -248,11 +278,14 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/splashtop'
     | '/terms'
+    | '/author/$'
     | '/blog/$slug'
+    | '/category/$'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/tag/$'
     | '/blog'
   id:
     | '__root__'
@@ -271,11 +304,14 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/splashtop'
     | '/terms'
+    | '/author/$'
     | '/blog/$slug'
+    | '/category/$'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/tag/$'
     | '/blog/'
   fileRoutesById: FileRoutesById
 }
@@ -295,11 +331,14 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SplashtopRoute: typeof SplashtopRoute
   TermsRoute: typeof TermsRoute
+  AuthorSplatRoute: typeof AuthorSplatRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  CategorySplatRoute: typeof CategorySplatRoute
   LocationsArroyoGrandeRoute: typeof LocationsArroyoGrandeRoute
   LocationsAtascaderoRoute: typeof LocationsAtascaderoRoute
   LocationsPasoRoblesRoute: typeof LocationsPasoRoblesRoute
   LocationsSanLuisObispoRoute: typeof LocationsSanLuisObispoRoute
+  TagSplatRoute: typeof TagSplatRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
 
@@ -417,6 +456,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tag/$': {
+      id: '/tag/$'
+      path: '/tag/$'
+      fullPath: '/tag/$'
+      preLoaderRoute: typeof TagSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/san-luis-obispo': {
       id: '/locations/san-luis-obispo'
       path: '/locations/san-luis-obispo'
@@ -445,11 +491,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsArroyoGrandeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/category/$': {
+      id: '/category/$'
+      path: '/category/$'
+      fullPath: '/category/$'
+      preLoaderRoute: typeof CategorySplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/$slug': {
       id: '/blog/$slug'
       path: '/blog/$slug'
       fullPath: '/blog/$slug'
       preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/author/$': {
+      id: '/author/$'
+      path: '/author/$'
+      fullPath: '/author/$'
+      preLoaderRoute: typeof AuthorSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -471,11 +531,14 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SplashtopRoute: SplashtopRoute,
   TermsRoute: TermsRoute,
+  AuthorSplatRoute: AuthorSplatRoute,
   BlogSlugRoute: BlogSlugRoute,
+  CategorySplatRoute: CategorySplatRoute,
   LocationsArroyoGrandeRoute: LocationsArroyoGrandeRoute,
   LocationsAtascaderoRoute: LocationsAtascaderoRoute,
   LocationsPasoRoblesRoute: LocationsPasoRoblesRoute,
   LocationsSanLuisObispoRoute: LocationsSanLuisObispoRoute,
+  TagSplatRoute: TagSplatRoute,
   BlogIndexRoute: BlogIndexRoute,
 }
 export const routeTree = rootRouteImport

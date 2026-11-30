@@ -11,13 +11,17 @@ const searchSchema = z.object({
 export const Route = createFileRoute("/blog/")({
   validateSearch: searchSchema,
   loaderDeps: ({ search: { page } }) => ({ page }),
-  loader: async ({ deps }) => fetchPosts(deps.page, 12),
-  head: () => buildSeo({
-    title: "Blog",
+  loader: async ({ deps }) => ({ ...(await fetchPosts(deps.page, 12)), page: deps.page }),
+  head: ({ loaderData }) => {
+    const page = loaderData?.page ?? 1;
+    return buildSeo({
+    title: page > 1 ? `Blog — page ${page}` : "Blog",
     description:
       "Practical IT, cybersecurity, and AI insights from the Digital Solution team — based on the Central Coast since 2015.",
-    path: "/blog",
-  }),
+    path: page > 1 ? `/blog?page=${page}` : "/blog",
+    noindex: page > 1 ? "follow" : false,
+  });
+  },
   errorComponent: ({ error }) => (
     <SiteShell overDark={false}>
       <div className="mx-auto max-w-3xl px-6 py-32 text-center">

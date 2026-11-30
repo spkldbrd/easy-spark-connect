@@ -11,7 +11,7 @@ import tamikaHero from "@/assets/tamika-hero.webp";
 export const Route = createFileRoute("/about")({
   head: () =>
     buildSeo({
-      title: "About | Digital Solution — SLO County IT Since 2015",
+      title: "About Us — SLO County IT Since 2015",
       description:
         "SLO County's trusted IT partner since 2015. Founded by an engineer with 30 years of Central Coast IT experience. Local team, no call centers, no surprises.",
       path: "/about",

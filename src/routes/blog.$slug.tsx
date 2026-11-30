@@ -2,7 +2,8 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site/SiteShell";
 import { CinematicCTA } from "@/components/site/PageHero";
 import { buildSeo } from "@/lib/seo";
-import { fetchPostBySlug, featuredImage, stripHtml, formatDate, hasCategorySlug } from "@/lib/wp";
+import { fetchPostBySlug, featuredImage, stripHtml, formatDate } from "@/lib/wp";
+import { isIndexablePost } from "@/lib/blog-indexability";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: async ({ params }) => {
@@ -12,7 +13,7 @@ export const Route = createFileRoute("/blog/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return buildSeo({ title: "Blog", description: "Digital Solution blog.", path: "/blog" });
+      return buildSeo({ title: "Blog", description: "Digital Solution blog.", path: "/blog", noindex: "follow" });
     }
     const { post } = loaderData;
     const title = stripHtml(post.title.rendered);
@@ -24,7 +25,7 @@ export const Route = createFileRoute("/blog/$slug")({
       path: `/blog/${post.slug}`,
       image: featuredImage(post),
       type: "article",
-      noindex: hasCategorySlug(post, "techtips") ? "follow" : false,
+      noindex: isIndexablePost(post) ? false : "follow",
     });
   },
   notFoundComponent: () => (

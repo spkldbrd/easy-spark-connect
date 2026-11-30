@@ -1,3 +1,4 @@
+# Preview/staging hosts are noindexed in-app via meta robots.
 User-agent: *
 Allow: /
 

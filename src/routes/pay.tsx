@@ -6,7 +6,7 @@ import { buildSeo } from "@/lib/seo";
 export const Route = createFileRoute("/pay")({
   head: () =>
     buildSeo({
-      title: "Pay Your Invoice — Digital Solution",
+      title: "Pay Your Invoice",
       description:
         "Securely pay your Digital Solution invoice through PayPal — the safer, easier way to pay online.",
       path: "/pay",

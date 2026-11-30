@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { WP_BASE, type WPPost } from "@/lib/wp";
+import { isIndexableSlug, isSyndicationSchedule } from "@/lib/blog-indexability";
 
 const BASE_URL = "https://digitalsolution.com";
 
@@ -24,22 +25,25 @@ const STATIC_ENTRIES: SitemapEntry[] = [
   { path: "/locations/arroyo-grande", changefreq: "monthly", priority: "0.7" },
   { path: "/microsoft-365", changefreq: "monthly", priority: "0.8" },
   { path: "/cybersecurity", changefreq: "monthly", priority: "0.8" },
-  { path: "/pricing", changefreq: "monthly", priority: "0.5" },
-  { path: "/pay", changefreq: "yearly", priority: "0.3" },
   { path: "/privacy", changefreq: "yearly", priority: "0.3" },
   { path: "/terms", changefreq: "yearly", priority: "0.3" },
 ];
 
 async function fetchAllPostEntries(): Promise<SitemapEntry[]> {
   const entries: SitemapEntry[] = [];
+  const catRes = await fetch(`${WP_BASE}/categories?slug=techtips&_fields=id`);
+  if (!catRes.ok) throw new Error(`WP category fetch failed: ${catRes.status}`);
+  const techtipsId = ((await catRes.json()) as { id: number }[])[0]?.id;
   let page = 1;
   let totalPages = 1;
   do {
-    const res = await fetch(`${WP_BASE}/posts?per_page=100&page=${page}&_fields=slug,modified`);
+    const res = await fetch(`${WP_BASE}/posts?per_page=100&page=${page}&_fields=slug,modified,date,categories`);
     if (!res.ok) throw new Error(`WP fetch failed: ${res.status}`);
     totalPages = Number(res.headers.get("x-wp-totalpages") || "1");
-    const posts = (await res.json()) as Pick<WPPost, "slug" | "modified">[];
+    const posts = (await res.json()) as (Pick<WPPost, "slug" | "modified" | "date"> & { categories?: number[] })[];
     for (const p of posts) {
+      if (!isIndexableSlug(p.slug)) continue;
+      if (techtipsId !== undefined && p.categories?.includes(techtipsId) && isSyndicationSchedule(p.date)) continue;
       entries.push({
         path: `/blog/${p.slug}`,
         lastmod: p.modified ? new Date(p.modified).toISOString() : undefined,
@@ -61,8 +65,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           const posts = await fetchAllPostEntries();
           entries = entries.concat(posts);
         } catch (err) {
-          console.error("Sitemap: WP fetch failed; refusing to serve an incomplete sitemap.", err);
-          return new Response("Sitemap temporarily unavailable", { status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" } });
+          console.error("Sitemap: WP fetch failed; serving static entries only.", err);
         }
 
         const urls = entries.map((e) =>
