@@ -7,6 +7,7 @@ const city: CityPageData = {
   region: "North County · SLO",
   proximity: "12 minutes north · same-day response",
   tagline: "Your business, our backyard.",
+  responseCopy: "A local engineer can usually be at your door within the hour in Paso Robles.",
   intro: (
     <>
       <p>

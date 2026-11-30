@@ -21,6 +21,13 @@ const STATIC_ENTRIES: SitemapEntry[] = [
   { path: "/locations/atascadero", changefreq: "monthly", priority: "0.7" },
   { path: "/locations/paso-robles", changefreq: "monthly", priority: "0.7" },
   { path: "/locations/san-luis-obispo", changefreq: "monthly", priority: "0.7" },
+  { path: "/locations/arroyo-grande", changefreq: "monthly", priority: "0.7" },
+  { path: "/microsoft-365", changefreq: "monthly", priority: "0.8" },
+  { path: "/cybersecurity", changefreq: "monthly", priority: "0.8" },
+  { path: "/pricing", changefreq: "monthly", priority: "0.5" },
+  { path: "/pay", changefreq: "yearly", priority: "0.3" },
+  { path: "/privacy", changefreq: "yearly", priority: "0.3" },
+  { path: "/terms", changefreq: "yearly", priority: "0.3" },
 ];
 
 async function fetchAllPostEntries(): Promise<SitemapEntry[]> {
@@ -54,7 +61,8 @@ export const Route = createFileRoute("/sitemap.xml")({
           const posts = await fetchAllPostEntries();
           entries = entries.concat(posts);
         } catch (err) {
-          console.error("Sitemap: WP fetch failed, serving static routes only.", err);
+          console.error("Sitemap: WP fetch failed; refusing to serve an incomplete sitemap.", err);
+          return new Response("Sitemap temporarily unavailable", { status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" } });
         }
 
         const urls = entries.map((e) =>

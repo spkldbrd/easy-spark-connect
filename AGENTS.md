@@ -1,0 +1,7 @@
+# Architecture rules
+
+- Keep route-specific content and buildSeo metadata in leaf routes; use shared section components only for layout, so each service and city retains unique indexable HTML.
+- Use local-seo builders for full headquarters NAP, service, and FAQ structured data; service areas must never imply a branch address.
+- CityPage responseCopy is city-specific; North County hour-based claims must not be inherited by central or South County pages.
+- Emit GA4 conversions through the guarded analytics helper and delegate link/CTA clicks once from the root; record form leads only after successful submission and never send form contents to analytics.
+- Registration aliases use server handlers with relative 301 Location headers so previews remain on their current origin.

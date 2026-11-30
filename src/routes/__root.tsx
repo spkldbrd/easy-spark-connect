@@ -1,24 +1,11 @@
 import { Outlet, createRootRoute, HeadContent, Scripts, useRouterState } from "@tanstack/react-router";
 import { useEffect } from "react";
+import { isEditorContext, installClickTracking, trackEvent } from "@/lib/analytics";
 
 const GA_MEASUREMENT_ID = "G-XVRBS8W3QK";
 import { NotFoundPage } from "@/components/NotFoundPage";
 
 const PRIMARY_ORIGIN = "https://digitalsolution.com";
-
-function isEditorContext() {
-  if (typeof window === "undefined") return true;
-  const host = window.location.hostname;
-  // Lovable editor preview hostnames
-  if (host.startsWith("id-preview--")) return true;
-  // Iframed (Lovable editor embeds the preview)
-  try {
-    if (window.self !== window.top) return true;
-  } catch {
-    return true;
-  }
-  return false;
-}
 
 import appCss from "../styles.css?url";
 
@@ -44,7 +31,7 @@ export const Route = createRootRoute({
     scripts: [
       { src: `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`, async: true },
       {
-        children: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: false });`,
+        children: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}if(!window.location.hostname.startsWith('id-preview')&&window.self===window.top){gtag('set', 'developer_id.dZjgwMW', true);gtag('js', new Date());gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: false });}`,
       },
     ],
   }),
@@ -68,6 +55,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
 }
 
 function RootComponent() {
+  useEffect(() => installClickTracking(), []);
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (!window.location.hostname.endsWith(".lovable.app")) return;
@@ -90,13 +78,15 @@ function RootComponent() {
   const search = useRouterState({ select: (s) => s.location.searchStr });
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const w = window as unknown as { gtag?: (...args: unknown[]) => void };
-    if (typeof w.gtag !== "function") return;
-    w.gtag("event", "page_view", {
-      page_path: pathname + (search ? `?${search}` : ""),
-      page_location: window.location.href,
-      page_title: document.title,
+    const frame = window.requestAnimationFrame(() => {
+      const pagePath = pathname + (search ? (search.startsWith("?") ? search : `?${search}`) : "");
+      trackEvent("page_view", {
+        page_path: pagePath,
+        page_location: window.location.origin + pagePath,
+        page_title: document.title,
+      });
     });
+    return () => window.cancelAnimationFrame(frame);
   }, [pathname, search]);
 
   return <Outlet />;

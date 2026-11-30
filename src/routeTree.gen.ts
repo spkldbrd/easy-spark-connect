@@ -9,11 +9,17 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as SplashtopRouteImport } from './routes/splashtop'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as RegistrationRouteImport } from './routes/registration'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as PayRouteImport } from './routes/pay'
+import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
 import { Route as ManagedItServicesRouteImport } from './routes/managed-it-services'
+import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as AiSolutionsRouteImport } from './routes/ai-solutions'
 import { Route as AboutRouteImport } from './routes/about'
@@ -22,8 +28,14 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as LocationsSanLuisObispoRouteImport } from './routes/locations.san-luis-obispo'
 import { Route as LocationsPasoRoblesRouteImport } from './routes/locations.paso-robles'
 import { Route as LocationsAtascaderoRouteImport } from './routes/locations.atascadero'
+import { Route as LocationsArroyoGrandeRouteImport } from './routes/locations.arroyo-grande'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SplashtopRoute = SplashtopRouteImport.update({
   id: '/splashtop',
   path: '/splashtop',
@@ -32,6 +44,21 @@ const SplashtopRoute = SplashtopRouteImport.update({
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegistrationRoute = RegistrationRouteImport.update({
+  id: '/registration',
+  path: '/registration',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PricingRoute = PricingRouteImport.update({
@@ -44,9 +71,19 @@ const PayRoute = PayRouteImport.update({
   path: '/pay',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Microsoft365Route = Microsoft365RouteImport.update({
+  id: '/microsoft-365',
+  path: '/microsoft-365',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ManagedItServicesRoute = ManagedItServicesRouteImport.update({
   id: '/managed-it-services',
   path: '/managed-it-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CybersecurityRoute = CybersecurityRouteImport.update({
+  id: '/cybersecurity',
+  path: '/cybersecurity',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -89,6 +126,11 @@ const LocationsAtascaderoRoute = LocationsAtascaderoRouteImport.update({
   path: '/locations/atascadero',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsArroyoGrandeRoute = LocationsArroyoGrandeRouteImport.update({
+  id: '/locations/arroyo-grande',
+  path: '/locations/arroyo-grande',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogSlugRoute = BlogSlugRouteImport.update({
   id: '/blog/$slug',
   path: '/blog/$slug',
@@ -100,12 +142,19 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/ai-solutions': typeof AiSolutionsRoute
   '/contact': typeof ContactRoute
+  '/cybersecurity': typeof CybersecurityRoute
   '/managed-it-services': typeof ManagedItServicesRoute
+  '/microsoft-365': typeof Microsoft365Route
   '/pay': typeof PayRoute
   '/pricing': typeof PricingRoute
+  '/privacy': typeof PrivacyRoute
+  '/register': typeof RegisterRoute
+  '/registration': typeof RegistrationRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
+  '/terms': typeof TermsRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
@@ -116,12 +165,19 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/ai-solutions': typeof AiSolutionsRoute
   '/contact': typeof ContactRoute
+  '/cybersecurity': typeof CybersecurityRoute
   '/managed-it-services': typeof ManagedItServicesRoute
+  '/microsoft-365': typeof Microsoft365Route
   '/pay': typeof PayRoute
   '/pricing': typeof PricingRoute
+  '/privacy': typeof PrivacyRoute
+  '/register': typeof RegisterRoute
+  '/registration': typeof RegistrationRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
+  '/terms': typeof TermsRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
@@ -133,12 +189,19 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/ai-solutions': typeof AiSolutionsRoute
   '/contact': typeof ContactRoute
+  '/cybersecurity': typeof CybersecurityRoute
   '/managed-it-services': typeof ManagedItServicesRoute
+  '/microsoft-365': typeof Microsoft365Route
   '/pay': typeof PayRoute
   '/pricing': typeof PricingRoute
+  '/privacy': typeof PrivacyRoute
+  '/register': typeof RegisterRoute
+  '/registration': typeof RegistrationRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/splashtop': typeof SplashtopRoute
+  '/terms': typeof TermsRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
@@ -151,12 +214,19 @@ export interface FileRouteTypes {
     | '/about'
     | '/ai-solutions'
     | '/contact'
+    | '/cybersecurity'
     | '/managed-it-services'
+    | '/microsoft-365'
     | '/pay'
     | '/pricing'
+    | '/privacy'
+    | '/register'
+    | '/registration'
     | '/sitemap.xml'
     | '/splashtop'
+    | '/terms'
     | '/blog/$slug'
+    | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
@@ -167,12 +237,19 @@ export interface FileRouteTypes {
     | '/about'
     | '/ai-solutions'
     | '/contact'
+    | '/cybersecurity'
     | '/managed-it-services'
+    | '/microsoft-365'
     | '/pay'
     | '/pricing'
+    | '/privacy'
+    | '/register'
+    | '/registration'
     | '/sitemap.xml'
     | '/splashtop'
+    | '/terms'
     | '/blog/$slug'
+    | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
@@ -183,12 +260,19 @@ export interface FileRouteTypes {
     | '/about'
     | '/ai-solutions'
     | '/contact'
+    | '/cybersecurity'
     | '/managed-it-services'
+    | '/microsoft-365'
     | '/pay'
     | '/pricing'
+    | '/privacy'
+    | '/register'
+    | '/registration'
     | '/sitemap.xml'
     | '/splashtop'
+    | '/terms'
     | '/blog/$slug'
+    | '/locations/arroyo-grande'
     | '/locations/atascadero'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
@@ -200,12 +284,19 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   AiSolutionsRoute: typeof AiSolutionsRoute
   ContactRoute: typeof ContactRoute
+  CybersecurityRoute: typeof CybersecurityRoute
   ManagedItServicesRoute: typeof ManagedItServicesRoute
+  Microsoft365Route: typeof Microsoft365Route
   PayRoute: typeof PayRoute
   PricingRoute: typeof PricingRoute
+  PrivacyRoute: typeof PrivacyRoute
+  RegisterRoute: typeof RegisterRoute
+  RegistrationRoute: typeof RegistrationRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SplashtopRoute: typeof SplashtopRoute
+  TermsRoute: typeof TermsRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  LocationsArroyoGrandeRoute: typeof LocationsArroyoGrandeRoute
   LocationsAtascaderoRoute: typeof LocationsAtascaderoRoute
   LocationsPasoRoblesRoute: typeof LocationsPasoRoblesRoute
   LocationsSanLuisObispoRoute: typeof LocationsSanLuisObispoRoute
@@ -214,6 +305,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/splashtop': {
       id: '/splashtop'
       path: '/splashtop'
@@ -226,6 +324,27 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/registration': {
+      id: '/registration'
+      path: '/registration'
+      fullPath: '/registration'
+      preLoaderRoute: typeof RegistrationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pricing': {
@@ -242,11 +361,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PayRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/microsoft-365': {
+      id: '/microsoft-365'
+      path: '/microsoft-365'
+      fullPath: '/microsoft-365'
+      preLoaderRoute: typeof Microsoft365RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/managed-it-services': {
       id: '/managed-it-services'
       path: '/managed-it-services'
       fullPath: '/managed-it-services'
       preLoaderRoute: typeof ManagedItServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cybersecurity': {
+      id: '/cybersecurity'
+      path: '/cybersecurity'
+      fullPath: '/cybersecurity'
+      preLoaderRoute: typeof CybersecurityRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -305,6 +438,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsAtascaderoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/arroyo-grande': {
+      id: '/locations/arroyo-grande'
+      path: '/locations/arroyo-grande'
+      fullPath: '/locations/arroyo-grande'
+      preLoaderRoute: typeof LocationsArroyoGrandeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/$slug': {
       id: '/blog/$slug'
       path: '/blog/$slug'
@@ -320,12 +460,19 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   AiSolutionsRoute: AiSolutionsRoute,
   ContactRoute: ContactRoute,
+  CybersecurityRoute: CybersecurityRoute,
   ManagedItServicesRoute: ManagedItServicesRoute,
+  Microsoft365Route: Microsoft365Route,
   PayRoute: PayRoute,
   PricingRoute: PricingRoute,
+  PrivacyRoute: PrivacyRoute,
+  RegisterRoute: RegisterRoute,
+  RegistrationRoute: RegistrationRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SplashtopRoute: SplashtopRoute,
+  TermsRoute: TermsRoute,
   BlogSlugRoute: BlogSlugRoute,
+  LocationsArroyoGrandeRoute: LocationsArroyoGrandeRoute,
   LocationsAtascaderoRoute: LocationsAtascaderoRoute,
   LocationsPasoRoblesRoute: LocationsPasoRoblesRoute,
   LocationsSanLuisObispoRoute: LocationsSanLuisObispoRoute,

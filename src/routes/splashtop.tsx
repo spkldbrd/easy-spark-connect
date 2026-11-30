@@ -1,16 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { buildSeo } from "@/lib/seo";
 
 const SPLASHTOP_URL = "https://my.splashtop.com/team_deployment/download/R44TWRZA3TP4";
 
 export const Route = createFileRoute("/splashtop")({
-  head: () => ({
-    meta: [
-      { title: "Splashtop Download — Digital Solution" },
-      { name: "description", content: "Redirecting to Splashtop download." },
-      { name: "robots", content: "noindex, nofollow" },
-    ],
-  }),
+  head: () => buildSeo({ title: "Splashtop Download", description: "Download the Digital Solution Splashtop remote support installer. Continue automatically or use the direct download button.", path: "/splashtop", noindex: true }),
   component: SplashtopRedirect,
 });
 

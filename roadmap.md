@@ -5,3 +5,7 @@ roadmap.md
 - [x] /managed-it-services hub page + city page updates
 - [x] /splashtop redirect page
 - [x] /pay page with PayPal button (no menu item)
+- [x] Strengthen managed IT hub and city pages with accurate local response and structured data
+- [x] Add Microsoft 365, cybersecurity, Arroyo Grande, privacy, and terms pages
+- [x] Add registration redirects and update internal links, sitemap, and llms.txt
+- [x] Add guarded GA4 lead, phone, email, and CTA events; verify this draft without publishing (form delivery simulated locally; no real emails sent)

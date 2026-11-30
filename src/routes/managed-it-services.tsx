@@ -3,10 +3,11 @@ import { ArrowRight, Phone, Check } from "lucide-react";
 import { SiteShell } from "@/components/site/SiteShell";
 import { CinematicCTA } from "@/components/site/PageHero";
 import { buildSeo } from "@/lib/seo";
+import { businessJsonLd } from "@/lib/local-seo";
 
 const TITLE = "Managed IT Services for SLO County Businesses";
 const DESCRIPTION =
-  "Flat-rate managed IT services for San Luis Obispo County — helpdesk, cybersecurity, cloud, and backups from a local team of engineers. Same-hour on-site since 2015.";
+  "Managed IT services for San Luis Obispo County: local helpdesk, cybersecurity, Microsoft 365, and backups from Atascadero engineers serving businesses since 2015.";
 
 const pillars = [
   {
@@ -15,10 +16,12 @@ const pillars = [
   },
   {
     label: "Cybersecurity & compliance",
+    to: "/cybersecurity" as const,
     desc: "Managed EDR, email security, MFA, patching, and security awareness training — with the documentation your insurer, HIPAA auditor, or client questionnaire asks for.",
   },
   {
     label: "Cloud & Microsoft 365",
+    to: "/microsoft-365" as const,
     desc: "Microsoft 365 and Google Workspace administration, migrations, licensing cleanup, SharePoint structure, and identity management.",
   },
   {
@@ -62,6 +65,11 @@ const cities = [
     name: "San Luis Obispo",
     blurb: "Downtown, the medical corridor, and Cal Poly.",
   },
+  {
+    to: "/locations/arroyo-grande" as const,
+    name: "Arroyo Grande",
+    blurb: "Village businesses, agriculture, and the Five Cities' coastal retail and hospitality — typically same-day on-site.",
+  },
 ];
 
 const faqs = [
@@ -83,7 +91,17 @@ const faqs = [
   },
   {
     q: "Do we have to replace our current IT provider all at once?",
-    a: "No. We run a documented transition: audit, documentation handoff, agent deployment, then cutover. Most transitions finish inside two weeks with no downtime.",
+    a: "No. We plan a documented transition: audit, documentation handoff, agent deployment, then cutover. Timing depends on your environment and vendor access; we agree a schedule before changes begin.",
+  },
+  {
+    q: "Is Microsoft 365 administration included?",
+    a: "Microsoft 365 administration is part of our managed IT work: account lifecycle, licensing review, Exchange, SharePoint, and identity settings. Your agreement confirms the administration scope, backup coverage, and any separate Microsoft licensing costs.",
+    to: "/microsoft-365" as const,
+  },
+  {
+    q: "Does managed IT include cybersecurity?",
+    a: "Security is maintained alongside your devices and network, including agreed EDR, email protection, MFA, managed patching, and training. We document the controls in your plan and review any insurer or medical-practice requirements rather than assume every business needs the same package.",
+    to: "/cybersecurity" as const,
   },
 ];
 
@@ -102,23 +120,12 @@ export const Route = createFileRoute("/managed-it-services")({
           name: "Managed IT Services — Digital Solution",
           description: DESCRIPTION,
           url: "https://digitalsolution.com/managed-it-services",
-          provider: {
-            "@type": "LocalBusiness",
-            "@id": "https://digitalsolution.com/#business",
-            name: "Digital Solution",
-            url: "https://digitalsolution.com",
-            telephone: "+1-805-466-4722",
-            address: {
-              "@type": "PostalAddress",
-              addressLocality: "Atascadero",
-              addressRegion: "CA",
-              addressCountry: "US",
-            },
-          },
+          provider: businessJsonLd(),
           areaServed: [
             { "@type": "City", name: "Atascadero" },
             { "@type": "City", name: "Paso Robles" },
             { "@type": "City", name: "San Luis Obispo" },
+            { "@type": "City", name: "Arroyo Grande" },
             { "@type": "AdministrativeArea", name: "San Luis Obispo County" },
           ],
           hasOfferCatalog: {
@@ -191,6 +198,17 @@ function ManagedItServicesPage() {
         </div>
       </section>
 
+      <section className="border-b border-border bg-background py-20">
+        <div className="mx-auto max-w-5xl px-6">
+          <h2 className="font-display text-3xl font-semibold tracking-normal sm:text-4xl">Why a local SLO County MSP?</h2>
+          <div className="mt-6 max-w-3xl space-y-5 text-base leading-relaxed text-muted-foreground">
+            <p>Our North County headquarters is at 7700 Santa Ynez Ave in Atascadero. That puts the engineers who answer your helpdesk calls close to your actual office: same-hour on-site in Atascadero, Paso Robles, and Templeton; same-day support in San Luis Obispo, with weekly scheduled SLO visits. South County and the Five Cities are typically same-day, not our North County hour-based service area.</p>
+            <p>Local support matters when a problem cannot be resolved remotely: a failed switch in a medical office, WiFi coverage in a historic storefront, or a workstation that must be replaced before a client meeting. We can coordinate building access and application vendors with the same team that knows your network.</p>
+            <p>Professional services and medical teams need controlled access to client and patient records. Wineries need seasonal account management and dependable tasting-room systems. Hospitality businesses need guest connectivity kept separate from office operations. We build the managed IT plan around those working patterns rather than treat every SLO County business as an interchangeable office.</p>
+          </div>
+        </div>
+      </section>
+
       {/* Pillars */}
       <section className="bg-background py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-6">
@@ -207,7 +225,7 @@ function ManagedItServicesPage() {
                   {String(i + 1).padStart(2, "0")}
                 </div>
                 <h3 className="mt-6 font-display text-xl font-semibold tracking-[-0.02em]">
-                  {p.label}
+                  {p.to ? <Link to={p.to} className="underline decoration-brand/40 underline-offset-4 hover:text-brand">{p.label}</Link> : p.label}
                 </h3>
                 <p className="mt-3 text-base leading-relaxed text-muted-foreground">
                   {p.desc}
@@ -245,7 +263,7 @@ function ManagedItServicesPage() {
             We serve businesses throughout San Luis Obispo County, with the
             fastest on-site response in North County.
           </p>
-          <div className="mt-12 grid gap-6 sm:grid-cols-3">
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {cities.map((c) => (
               <Link
                 key={c.to}
@@ -280,6 +298,7 @@ function ManagedItServicesPage() {
                 </dt>
                 <dd className="mt-3 text-base leading-relaxed text-muted-foreground">
                   {f.a}
+                  {f.to && <> <Link to={f.to} className="text-brand underline underline-offset-4">Learn more</Link>.</>}
                 </dd>
               </div>
             ))}

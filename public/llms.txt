@@ -1,8 +1,10 @@
 # Digital Solution
 
-> Boutique managed IT, cybersecurity, and AI partner serving San Luis Obispo County since 2015. Family-owned, North County-based, with same-hour on-site response across Atascadero, Paso Robles, and San Luis Obispo.
+> Boutique managed IT, cybersecurity, and AI partner serving San Luis Obispo County since 2015. Atascadero headquarters, same-hour North County response, same-day SLO support, and typically same-day Five Cities visits.
 
 Digital Solution is a local managed service provider (MSP) headquartered in Atascadero, California. We provide managed IT, cybersecurity, cloud, and AI implementation services to professional services, healthcare, hospitality, wineries, and small-to-mid-sized businesses throughout SLO County.
+
+Legal name: Central Coast Digital Solution, LLC. Headquarters: 7700 Santa Ynez Ave, Atascadero, CA 93422. Phone: 805-466-4722. Email: hello@digitalsolution.com.
 
 ## Pages
 
@@ -11,9 +13,15 @@ Digital Solution is a local managed service provider (MSP) headquartered in Atas
 - [About](/about): Company history since 2015, team bios, and local roots.
 - [AI Solutions](/ai-solutions): AI implementation and consulting — automation, workflow integration, and practical AI for small businesses.
 - [Contact](/contact): Phone, email, hours, address, and contact form.
+- [Microsoft 365 Management](/microsoft-365): Tenant administration, licensing, SharePoint, Exchange, MFA, migrations, and cloud data backup for Central Coast firms.
+- [Cybersecurity](/cybersecurity): Managed EDR, email security, MFA, patching, awareness training, and insurer or HIPAA documentation support.
+- [Blog](/blog): Public technology articles and company updates.
+- [Privacy](/privacy): Inquiry information, service providers, analytics, cookies, and California privacy requests.
+- [Terms](/terms): Website use, estimates, inquiries, and third-party services.
 
 ## Locations
 
 - [Atascadero IT Support](/locations/atascadero): Headquarters — same-hour on-site response for North County businesses.
 - [Paso Robles IT Support](/locations/paso-robles): Wine country IT, POS, WiFi, and 24/7 monitoring.
 - [San Luis Obispo IT Support](/locations/san-luis-obispo): Downtown SLO, Cal Poly area, healthcare, and hospitality IT.
+- [Arroyo Grande IT Support](/locations/arroyo-grande): Original Five Cities coverage for the Village, agriculture, medical offices, and coastal retail and hospitality in Grover Beach, Pismo Beach, and Oceano.

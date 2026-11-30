@@ -48,12 +48,12 @@ export function Footer() {
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-wider text-white/80">Services</h4>
             <ul className="mt-4 space-y-2 text-sm text-white/60">
-              <li><a href="/#services" className="hover:text-white">Managed IT</a></li>
-              <li><a href="/#services" className="hover:text-white">Cybersecurity</a></li>
-              <li><a href="/#services" className="hover:text-white">Cloud & Microsoft 365</a></li>
+              <li><Link to="/managed-it-services" className="hover:text-white">Managed IT</Link></li>
+              <li><Link to="/cybersecurity" className="hover:text-white">Cybersecurity</Link></li>
+              <li><Link to="/microsoft-365" className="hover:text-white">Cloud & Microsoft 365</Link></li>
               <li><a href="/#services" className="hover:text-white">Backup & Disaster Recovery</a></li>
               <li><a href="/#services" className="hover:text-white">Business VoIP</a></li>
-              <li><a href="/#services" className="hover:text-white">AI Solutions</a></li>
+              <li><Link to="/ai-solutions" className="hover:text-white">AI Solutions</Link></li>
             </ul>
           </div>
           <div>
@@ -62,6 +62,8 @@ export function Footer() {
               <li><Link to="/about" className="hover:text-white">About</Link></li>
               <li><Link to="/blog" className="hover:text-white">Blog</Link></li>
               <li><Link to="/contact" className="hover:text-white">Contact</Link></li>
+              <li><Link to="/privacy" className="hover:text-white">Privacy</Link></li>
+              <li><Link to="/terms" className="hover:text-white">Terms</Link></li>
             </ul>
           </div>
           <div>
@@ -69,7 +71,8 @@ export function Footer() {
             <ul className="mt-4 space-y-3 text-sm text-white/60">
               <li className="flex items-start gap-2"><Clock className="mt-0.5 h-4 w-4 shrink-0" />8am to 5pm Monday - Friday </li>
               <li className="flex items-start gap-2"><img src={callTextIcon} alt="Call or text" className="mt-0.5 h-5 w-5 shrink-0 brightness-0 invert opacity-60" /><a href="tel:+18054664722" className="hover:text-white">805-466-4722</a></li>
-              <li className="flex items-start gap-2"><Mail className="mt-0.5 h-4 w-4 shrink-0" />hello@digitalsolution.com</li>
+              <li className="flex items-start gap-2"><Mail className="mt-0.5 h-4 w-4 shrink-0" /><a href="mailto:hello@digitalsolution.com" className="break-all hover:text-white">hello@digitalsolution.com</a></li>
+              <li className="flex items-start gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0" /><span>7700 Santa Ynez Ave<br />Atascadero, CA 93422</span></li>
               
             </ul>
           </div>
@@ -94,7 +97,7 @@ export function Footer() {
               { label: "Avila Beach" },
               { label: "Pismo Beach" },
               { label: "Grover Beach" },
-              { label: "Arroyo Grande" },
+              { label: "Arroyo Grande", to: "/locations/arroyo-grande" },
             ] as const).map((c, i, arr) => (
               <span key={c.label} className="flex items-center gap-1">
                 {"to" in c ? (

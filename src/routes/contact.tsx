@@ -6,6 +6,7 @@ import { Phone, Mail, MapPin, Clock, Send } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { sendContactMessage } from "@/lib/contact.functions";
+import { trackLead } from "@/lib/analytics";
 
 const RECAPTCHA_SITE_KEY = "6LfWyfIsAAAAANqSnCCHSeSfC4EHLFA_1CsiZ4BG";
 
@@ -91,10 +92,11 @@ function ContactPage() {
     setSubmitting(true);
     const fd = new FormData(e.currentTarget);
     try {
-      if (!window.grecaptcha) throw new Error("reCAPTCHA not loaded yet — try again in a moment.");
+      const grecaptcha = window.grecaptcha;
+      if (!grecaptcha) throw new Error("reCAPTCHA not loaded yet — try again in a moment.");
       const recaptchaToken: string = await new Promise((resolve, reject) => {
-        window.grecaptcha!.ready(() => {
-          window.grecaptcha!.execute(RECAPTCHA_SITE_KEY, { action: "contact" }).then(resolve, reject);
+        grecaptcha.ready(() => {
+          grecaptcha.execute(RECAPTCHA_SITE_KEY, { action: "contact" }).then(resolve, reject);
         });
       });
       await send({
@@ -107,6 +109,7 @@ function ContactPage() {
           recaptchaToken,
         },
       });
+      trackLead("contact");
       setSent(true);
     } catch (err) {
       console.error(err);

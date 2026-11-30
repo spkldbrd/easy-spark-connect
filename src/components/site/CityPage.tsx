@@ -3,6 +3,8 @@ import { ArrowRight, MapPin, Clock, Phone } from "lucide-react";
 import type { ReactNode } from "react";
 import { SiteShell } from "@/components/site/SiteShell";
 import { CinematicCTA } from "@/components/site/PageHero";
+import { FaqSection, RelatedLinks } from "@/components/site/ContentSections";
+import type { Faq } from "@/lib/local-seo";
 
 export type CityPageData = {
   /** City name as displayed (e.g. "Atascadero") */
@@ -23,6 +25,9 @@ export type CityPageData = {
   pullQuote?: string;
   /** A neighborhood / landmark namedrop list, comma-joined in copy */
   neighborhoods: string[];
+  /** Explicit city-specific response; never infer central/south county from North County. */
+  responseCopy?: string;
+  faqs?: Faq[];
 };
 
 export function CityPage({ city }: { city: CityPageData }) {
@@ -157,10 +162,14 @@ export function CityPage({ city }: { city: CityPageData }) {
             <span className="text-brand">
               {city.neighborhoods.join(" to ")}
             </span>
-            , a local engineer can usually be at your door within the hour.
+            .
           </p>
+          {city.responseCopy && <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">{city.responseCopy}</p>}
         </div>
       </section>
+
+      {city.faqs && <FaqSection faqs={city.faqs} title={`IT support questions in ${city.name}.`} />}
+      <RelatedLinks cityName={city.name} />
 
       <CinematicCTA
         title={`Need IT in ${city.name}?`}

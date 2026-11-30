@@ -7,6 +7,7 @@ const city: CityPageData = {
   region: "North County · SLO",
   proximity: "Headquartered here · 0 minutes away",
   tagline: "Our home town.",
+  responseCopy: "A local engineer can usually be at your door within the hour in Atascadero.",
   intro: (
     <>
       <p>

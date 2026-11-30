@@ -51,8 +51,8 @@ export function Header({ overDark = false }: { overDark?: boolean }) {
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">
-          <a
-            href="/#services"
+          <Link
+            to="/managed-it-services"
             className={`rounded-full px-3.5 py-2 text-sm font-medium transition ${
               transparent
                 ? "text-white/70 hover:text-white"
@@ -60,7 +60,7 @@ export function Header({ overDark = false }: { overDark?: boolean }) {
             }`}
           >
             IT Services
-          </a>
+          </Link>
           {nav.map((n) => (
             <Link
               key={n.to}
@@ -114,13 +114,13 @@ export function Header({ overDark = false }: { overDark?: boolean }) {
       {open && (
         <div className="border-t border-border bg-background text-foreground lg:hidden">
           <nav className="flex flex-col p-4">
-            <a
-              href="/#services"
+            <Link
+              to="/managed-it-services"
               onClick={() => setOpen(false)}
               className="rounded-lg px-4 py-3 text-sm font-medium hover:bg-secondary"
             >
               IT Services
-            </a>
+            </Link>
             {nav.map((n) => (
               <Link
                 key={n.to}
