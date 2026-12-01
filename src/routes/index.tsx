@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
@@ -88,6 +88,10 @@ const serviceTabs: Array<{
 ];
 
 export const Route = createFileRoute("/")({
+  // Old WordPress shortlinks (/?p=950) permanently redirect to the clean homepage.
+  beforeLoad: ({ location }) => {
+    if (new URLSearchParams(location.searchStr).has("p")) throw redirect({ to: "/", statusCode: 301 });
+  },
   head: () =>
     buildSeo({
       title: "The IT team that actually shows up",
