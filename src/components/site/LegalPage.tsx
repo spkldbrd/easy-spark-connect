@@ -10,7 +10,7 @@ export function LegalPage({ title, subtitle, children }: { title: string; subtit
         {children}
         <div className="mt-12 border-t border-border pt-6 text-sm text-muted-foreground">
           <p>These are standard website terms and notices. Central Coast Digital Solution, LLC can update them as our website, services, or applicable requirements change. These drafts do not replace a signed service agreement.</p>
-          <address className="not-italic">Digital Solution · Central Coast Digital Solution, LLC<br />7700 Santa Ynez Ave, Atascadero, CA 93422<br /><a href="tel:+18054664722">805-466-4722</a> · <a href="mailto:hello@digitalsolution.com">hello@digitalsolution.com</a></address>
+          <address className="not-italic">Digital Solution · Central Coast Digital Solution, LLC{" "}<br />7700 Santa Ynez Ave, Atascadero, CA 93422{" "}<br /><a href="tel:+18054664722">805-466-4722</a> · <a href="mailto:hello@digitalsolution.com">hello@digitalsolution.com</a></address>
         </div>
       </article>
     </SiteShell>
