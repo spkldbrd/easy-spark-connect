@@ -309,9 +309,6 @@ function HomePage() {
               </h1>
 
               <p className="mt-10 max-w-xl text-lg text-white/70 sm:text-xl">
-                IT for Central Coast small and mid-sized businesses, from a handful of users to a few hundred.
-              </p>
-              <p className="mt-5 max-w-xl text-lg text-white/70 sm:text-xl">
                 {slide.body}
               </p>
 
@@ -330,6 +327,11 @@ function HomePage() {
                   {slide.secondaryCta.label}
                 </a>
               </div>
+
+              <p className="mt-6 text-sm text-white/45">
+                IT for Central Coast small and mid-sized businesses, from a
+                handful of users to a few hundred.
+              </p>
             </div>
 
             {/* Bottom hairline — pull-quote / by-line + slider controls */}
