@@ -70,6 +70,7 @@ import { Route as LocationsOceanoRouteImport } from './routes/locations.oceano'
 import { Route as LocationsPasoRoblesRouteImport } from './routes/locations.paso-robles'
 import { Route as LocationsPismoBeachRouteImport } from './routes/locations.pismo-beach'
 import { Route as LocationsSanLuisObispoRouteImport } from './routes/locations.san-luis-obispo'
+import { Route as LocationsSantaMargaritaRouteImport } from './routes/locations.santa-margarita'
 import { Route as LocationsShellBeachRouteImport } from './routes/locations.shell-beach'
 import { Route as LocationsTempletonRouteImport } from './routes/locations.templeton'
 import { Route as ServicesBackupDrRouteImport } from './routes/services_.backup-dr'
@@ -393,6 +394,11 @@ const LocationsSanLuisObispoRoute = LocationsSanLuisObispoRouteImport.update({
   path: '/locations/san-luis-obispo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsSantaMargaritaRoute = LocationsSantaMargaritaRouteImport.update({
+  id: '/locations/santa-margarita',
+  path: '/locations/santa-margarita',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsShellBeachRoute = LocationsShellBeachRouteImport.update({
   id: '/locations/shell-beach',
   path: '/locations/shell-beach',
@@ -529,6 +535,7 @@ export interface FileRoutesByFullPath {
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/pismo-beach': typeof LocationsPismoBeachRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/santa-margarita': typeof LocationsSantaMargaritaRoute
   '/locations/shell-beach': typeof LocationsShellBeachRoute
   '/locations/templeton': typeof LocationsTempletonRoute
   '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
@@ -606,6 +613,7 @@ export interface FileRoutesByTo {
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/pismo-beach': typeof LocationsPismoBeachRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/santa-margarita': typeof LocationsSantaMargaritaRoute
   '/locations/shell-beach': typeof LocationsShellBeachRoute
   '/locations/templeton': typeof LocationsTempletonRoute
   '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
@@ -684,6 +692,7 @@ export interface FileRoutesById {
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/pismo-beach': typeof LocationsPismoBeachRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/santa-margarita': typeof LocationsSantaMargaritaRoute
   '/locations/shell-beach': typeof LocationsShellBeachRoute
   '/locations/templeton': typeof LocationsTempletonRoute
   '/services_/backup-dr': typeof ServicesBackupDrRouteWithChildren
@@ -763,6 +772,7 @@ export interface FileRouteTypes {
     | '/locations/paso-robles'
     | '/locations/pismo-beach'
     | '/locations/san-luis-obispo'
+    | '/locations/santa-margarita'
     | '/locations/shell-beach'
     | '/locations/templeton'
     | '/services/backup-dr'
@@ -840,6 +850,7 @@ export interface FileRouteTypes {
     | '/locations/paso-robles'
     | '/locations/pismo-beach'
     | '/locations/san-luis-obispo'
+    | '/locations/santa-margarita'
     | '/locations/shell-beach'
     | '/locations/templeton'
     | '/services/backup-dr'
@@ -917,6 +928,7 @@ export interface FileRouteTypes {
     | '/locations/paso-robles'
     | '/locations/pismo-beach'
     | '/locations/san-luis-obispo'
+    | '/locations/santa-margarita'
     | '/locations/shell-beach'
     | '/locations/templeton'
     | '/services_/backup-dr'
@@ -995,6 +1007,7 @@ export interface RootRouteChildren {
   LocationsPasoRoblesRoute: typeof LocationsPasoRoblesRoute
   LocationsPismoBeachRoute: typeof LocationsPismoBeachRoute
   LocationsSanLuisObispoRoute: typeof LocationsSanLuisObispoRoute
+  LocationsSantaMargaritaRoute: typeof LocationsSantaMargaritaRoute
   LocationsShellBeachRoute: typeof LocationsShellBeachRoute
   LocationsTempletonRoute: typeof LocationsTempletonRoute
   ServicesBackupDrRoute: typeof ServicesBackupDrRouteWithChildren
@@ -1440,6 +1453,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsSanLuisObispoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/santa-margarita': {
+      id: '/locations/santa-margarita'
+      path: '/locations/santa-margarita'
+      fullPath: '/locations/santa-margarita'
+      preLoaderRoute: typeof LocationsSantaMargaritaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/shell-beach': {
       id: '/locations/shell-beach'
       path: '/locations/shell-beach'
@@ -1614,6 +1634,7 @@ const rootRouteChildren: RootRouteChildren = {
   LocationsPasoRoblesRoute: LocationsPasoRoblesRoute,
   LocationsPismoBeachRoute: LocationsPismoBeachRoute,
   LocationsSanLuisObispoRoute: LocationsSanLuisObispoRoute,
+  LocationsSantaMargaritaRoute: LocationsSantaMargaritaRoute,
   LocationsShellBeachRoute: LocationsShellBeachRoute,
   LocationsTempletonRoute: LocationsTempletonRoute,
   ServicesBackupDrRoute: ServicesBackupDrRouteWithChildren,

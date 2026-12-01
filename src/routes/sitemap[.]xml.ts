@@ -25,6 +25,7 @@ const STATIC_ENTRIES: SitemapEntry[] = [
   { path: "/locations/arroyo-grande", changefreq: "monthly", priority: "0.7" },
   { path: "/locations/morro-bay", changefreq: "monthly", priority: "0.7" },
   { path: "/locations/templeton", changefreq: "monthly", priority: "0.7" },
+  { path: "/locations/santa-margarita", changefreq: "monthly", priority: "0.7" },
   { path: "/locations/nipomo", changefreq: "monthly", priority: "0.7" },
   { path: "/locations/cayucos", changefreq: "monthly", priority: "0.7" },
   { path: "/locations/avila-beach", changefreq: "monthly", priority: "0.7" },

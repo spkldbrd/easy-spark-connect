@@ -80,6 +80,11 @@ const cities = [
     blurb: "Medical offices and clinics near the Las Tablas Road corridor, plus Main Street businesses — typically within the hour.",
   },
   {
+    to: "/locations/santa-margarita" as const,
+    name: "Santa Margarita",
+    blurb: "Local shops, contractors, ranch offices, and small teams — remote and on-site support from nearby Atascadero.",
+  },
+  {
     to: "/locations/morro-bay" as const,
     name: "Morro Bay",
     blurb: "Harbor and Embarcadero businesses, plus Los Osos and Baywood offices — typically same-day on-site.",
@@ -156,6 +161,7 @@ export const Route = createFileRoute("/managed-it-services")({
             { "@type": "City", name: "San Luis Obispo" },
             { "@type": "City", name: "Arroyo Grande" },
             { "@type": "City", name: "Templeton" },
+            { "@type": "City", name: "Santa Margarita" },
             { "@type": "City", name: "Morro Bay" },
             { "@type": "City", name: "Nipomo" },
             { "@type": "City", name: "Cayucos" },

@@ -33,6 +33,7 @@ Legal name: Central Coast Digital Solution, LLC. Headquarters: 7700 Santa Ynez A
 - [San Luis Obispo IT Support](/locations/san-luis-obispo): Downtown SLO, Cal Poly area, healthcare, and hospitality IT.
 - [Arroyo Grande & Five Cities IT Support](/locations/arroyo-grande): Five Cities coverage for Arroyo Grande, Grover Beach, Oceano, Pismo Beach, and Shell Beach — typically same-day on-site.
 - [Templeton IT Support](/locations/templeton): HIPAA-aware IT for Templeton medical offices and clinics, plus Main Street businesses — typically within-the-hour North County on-site support.
+- [Santa Margarita IT Support](/locations/santa-margarita): Managed IT, Microsoft 365, security, and backups for local shops, contractors, ranch offices, and small teams — remote and on-site support from nearby Atascadero.
 - [Morro Bay IT Support](/locations/morro-bay): Morro Bay, Los Osos, and Baywood — managed IT, Microsoft 365, and typically same-day on-site visits.
 - [Nipomo IT Support](/locations/nipomo): Nipomo and South County agriculture, ranching, and professional offices — typically same-day on-site.
 - [Cayucos IT Support](/locations/cayucos): Ocean Avenue shops, restaurants, inns, and home-based businesses in Cayucos — typically same-day on-site.

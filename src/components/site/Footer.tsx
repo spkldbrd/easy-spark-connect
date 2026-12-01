@@ -93,7 +93,7 @@ export function Footer() {
               { label: "Atascadero", to: "/locations/atascadero" },
               { label: "Templeton", to: "/locations/templeton" },
               { label: "Paso Robles", to: "/locations/paso-robles" },
-              { label: "Santa Margarita" },
+              { label: "Santa Margarita", to: "/locations/santa-margarita" },
               { label: "San Luis Obispo", to: "/locations/san-luis-obispo" },
               { label: "Morro Bay", to: "/locations/morro-bay" },
               { label: "Cayucos", to: "/locations/cayucos" },
@@ -106,13 +106,9 @@ export function Footer() {
               { label: "Nipomo", to: "/locations/nipomo" },
             ] as const).map((c, i, arr) => (
               <span key={c.label} className="flex items-center gap-1">
-                {"to" in c ? (
-                  <Link to={c.to} className="transition hover:text-white">
-                    {c.label}
-                  </Link>
-                ) : (
-                  <span className="text-white/35">{c.label}</span>
-                )}
+                <Link to={c.to} className="transition hover:text-white">
+                  {c.label}
+                </Link>
                 {i < arr.length - 1 && <span className="text-white/25">·</span>}
               </span>
             ))}
