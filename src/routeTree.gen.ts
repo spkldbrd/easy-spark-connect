@@ -15,6 +15,7 @@ import { Route as AiSolutionsRouteImport } from './routes/ai-solutions'
 import { Route as AlthouseAndMeadeRemoteWorkSurveyRouteImport } from './routes/althouse-and-meade-remote-work-survey'
 import { Route as AttributionRouteImport } from './routes/attribution'
 import { Route as BackupDrRouteImport } from './routes/backup-dr'
+import { Route as BusinessVoipRouteImport } from './routes/business-voip'
 import { Route as CheckMyEmailComplianceRouteImport } from './routes/check-my-email-compliance'
 import { Route as ChecklistRouteImport } from './routes/checklist'
 import { Route as CloudRouteImport } from './routes/cloud'
@@ -22,14 +23,17 @@ import { Route as ComplianceRouteImport } from './routes/compliance'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
 import { Route as HaloCustomizationServicesRouteImport } from './routes/halo-customization-services'
+import { Route as HardwareProcurementRouteImport } from './routes/hardware-procurement'
 import { Route as HaveIBeenHackedRouteImport } from './routes/have-i-been-hacked'
 import { Route as HolidaysRouteImport } from './routes/holidays'
 import { Route as JoinRouteImport } from './routes/join'
 import { Route as KeeperSetupGuideRouteImport } from './routes/keeper-setup-guide'
+import { Route as ManagedBackupRouteImport } from './routes/managed-backup'
 import { Route as ManagedItServicesRouteImport } from './routes/managed-it-services'
 import { Route as ManagedServicesRouteImport } from './routes/managed-services'
 import { Route as MediaRouteImport } from './routes/media'
 import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
+import { Route as NetworkCablingRouteImport } from './routes/network-cabling'
 import { Route as NewClientFormRouteImport } from './routes/new-client-form'
 import { Route as OnboardingFormRouteImport } from './routes/onboarding-form'
 import { Route as PayRouteImport } from './routes/pay'
@@ -48,6 +52,7 @@ import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ThanksRouteImport } from './routes/thanks'
 import { Route as VoipServicesRouteImport } from './routes/voip-services'
 import { Route as WebRouteImport } from './routes/web'
+import { Route as WebsiteDesignRouteImport } from './routes/website-design'
 import { Route as AuthorSplatRouteImport } from './routes/author.$'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -55,8 +60,13 @@ import { Route as CategorySplatRouteImport } from './routes/category.$'
 import { Route as ChecklistPdfDownload2617RouteImport } from './routes/checklist_.pdf-download-2617'
 import { Route as LocationsArroyoGrandeRouteImport } from './routes/locations.arroyo-grande'
 import { Route as LocationsAtascaderoRouteImport } from './routes/locations.atascadero'
+import { Route as LocationsAvilaBeachRouteImport } from './routes/locations.avila-beach'
+import { Route as LocationsCayucosRouteImport } from './routes/locations.cayucos'
+import { Route as LocationsMorroBayRouteImport } from './routes/locations.morro-bay'
+import { Route as LocationsNipomoRouteImport } from './routes/locations.nipomo'
 import { Route as LocationsPasoRoblesRouteImport } from './routes/locations.paso-robles'
 import { Route as LocationsSanLuisObispoRouteImport } from './routes/locations.san-luis-obispo'
+import { Route as LocationsTempletonRouteImport } from './routes/locations.templeton'
 import { Route as ServicesBackupDrRouteImport } from './routes/services_.backup-dr'
 import { Route as ServicesCloudRouteImport } from './routes/services_.cloud'
 import { Route as ServicesComplianceRouteImport } from './routes/services_.compliance'
@@ -101,6 +111,11 @@ const BackupDrRoute = BackupDrRouteImport.update({
   path: '/backup-dr',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BusinessVoipRoute = BusinessVoipRouteImport.update({
+  id: '/business-voip',
+  path: '/business-voip',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CheckMyEmailComplianceRoute = CheckMyEmailComplianceRouteImport.update({
   id: '/check-my-email-compliance',
   path: '/check-my-email-compliance',
@@ -137,6 +152,11 @@ const HaloCustomizationServicesRoute =
     path: '/halo-customization-services',
     getParentRoute: () => rootRouteImport,
   } as any)
+const HardwareProcurementRoute = HardwareProcurementRouteImport.update({
+  id: '/hardware-procurement',
+  path: '/hardware-procurement',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HaveIBeenHackedRoute = HaveIBeenHackedRouteImport.update({
   id: '/have-i-been-hacked',
   path: '/have-i-been-hacked',
@@ -157,6 +177,11 @@ const KeeperSetupGuideRoute = KeeperSetupGuideRouteImport.update({
   path: '/keeper-setup-guide',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ManagedBackupRoute = ManagedBackupRouteImport.update({
+  id: '/managed-backup',
+  path: '/managed-backup',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ManagedItServicesRoute = ManagedItServicesRouteImport.update({
   id: '/managed-it-services',
   path: '/managed-it-services',
@@ -175,6 +200,11 @@ const MediaRoute = MediaRouteImport.update({
 const Microsoft365Route = Microsoft365RouteImport.update({
   id: '/microsoft-365',
   path: '/microsoft-365',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NetworkCablingRoute = NetworkCablingRouteImport.update({
+  id: '/network-cabling',
+  path: '/network-cabling',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NewClientFormRoute = NewClientFormRouteImport.update({
@@ -267,6 +297,11 @@ const WebRoute = WebRouteImport.update({
   path: '/web',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WebsiteDesignRoute = WebsiteDesignRouteImport.update({
+  id: '/website-design',
+  path: '/website-design',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AuthorSplatRoute = AuthorSplatRouteImport.update({
   id: '/author/$',
   path: '/author/$',
@@ -303,6 +338,26 @@ const LocationsAtascaderoRoute = LocationsAtascaderoRouteImport.update({
   path: '/locations/atascadero',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsAvilaBeachRoute = LocationsAvilaBeachRouteImport.update({
+  id: '/locations/avila-beach',
+  path: '/locations/avila-beach',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsCayucosRoute = LocationsCayucosRouteImport.update({
+  id: '/locations/cayucos',
+  path: '/locations/cayucos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsMorroBayRoute = LocationsMorroBayRouteImport.update({
+  id: '/locations/morro-bay',
+  path: '/locations/morro-bay',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsNipomoRoute = LocationsNipomoRouteImport.update({
+  id: '/locations/nipomo',
+  path: '/locations/nipomo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsPasoRoblesRoute = LocationsPasoRoblesRouteImport.update({
   id: '/locations/paso-robles',
   path: '/locations/paso-robles',
@@ -311,6 +366,11 @@ const LocationsPasoRoblesRoute = LocationsPasoRoblesRouteImport.update({
 const LocationsSanLuisObispoRoute = LocationsSanLuisObispoRouteImport.update({
   id: '/locations/san-luis-obispo',
   path: '/locations/san-luis-obispo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsTempletonRoute = LocationsTempletonRouteImport.update({
+  id: '/locations/templeton',
+  path: '/locations/templeton',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesBackupDrRoute = ServicesBackupDrRouteImport.update({
@@ -385,6 +445,7 @@ export interface FileRoutesByFullPath {
   '/althouse-and-meade-remote-work-survey': typeof AlthouseAndMeadeRemoteWorkSurveyRoute
   '/attribution': typeof AttributionRoute
   '/backup-dr': typeof BackupDrRoute
+  '/business-voip': typeof BusinessVoipRoute
   '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
   '/checklist': typeof ChecklistRoute
   '/cloud': typeof CloudRoute
@@ -392,14 +453,17 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
   '/halo-customization-services': typeof HaloCustomizationServicesRoute
+  '/hardware-procurement': typeof HardwareProcurementRoute
   '/have-i-been-hacked': typeof HaveIBeenHackedRoute
   '/holidays': typeof HolidaysRoute
   '/join': typeof JoinRoute
   '/keeper-setup-guide': typeof KeeperSetupGuideRoute
+  '/managed-backup': typeof ManagedBackupRoute
   '/managed-it-services': typeof ManagedItServicesRoute
   '/managed-services': typeof ManagedServicesRoute
   '/media': typeof MediaRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/network-cabling': typeof NetworkCablingRoute
   '/new-client-form': typeof NewClientFormRoute
   '/onboarding-form': typeof OnboardingFormRoute
   '/pay': typeof PayRoute
@@ -418,14 +482,20 @@ export interface FileRoutesByFullPath {
   '/thanks': typeof ThanksRoute
   '/voip-services': typeof VoipServicesRoute
   '/web': typeof WebRoute
+  '/website-design': typeof WebsiteDesignRoute
   '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$': typeof CategorySplatRoute
   '/checklist/pdf-download-2617': typeof ChecklistPdfDownload2617Route
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
+  '/locations/avila-beach': typeof LocationsAvilaBeachRoute
+  '/locations/cayucos': typeof LocationsCayucosRoute
+  '/locations/morro-bay': typeof LocationsMorroBayRoute
+  '/locations/nipomo': typeof LocationsNipomoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/templeton': typeof LocationsTempletonRoute
   '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
   '/services/cloud': typeof ServicesCloudRoute
   '/services/compliance': typeof ServicesComplianceRoute
@@ -447,6 +517,7 @@ export interface FileRoutesByTo {
   '/althouse-and-meade-remote-work-survey': typeof AlthouseAndMeadeRemoteWorkSurveyRoute
   '/attribution': typeof AttributionRoute
   '/backup-dr': typeof BackupDrRoute
+  '/business-voip': typeof BusinessVoipRoute
   '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
   '/checklist': typeof ChecklistRoute
   '/cloud': typeof CloudRoute
@@ -454,14 +525,17 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
   '/halo-customization-services': typeof HaloCustomizationServicesRoute
+  '/hardware-procurement': typeof HardwareProcurementRoute
   '/have-i-been-hacked': typeof HaveIBeenHackedRoute
   '/holidays': typeof HolidaysRoute
   '/join': typeof JoinRoute
   '/keeper-setup-guide': typeof KeeperSetupGuideRoute
+  '/managed-backup': typeof ManagedBackupRoute
   '/managed-it-services': typeof ManagedItServicesRoute
   '/managed-services': typeof ManagedServicesRoute
   '/media': typeof MediaRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/network-cabling': typeof NetworkCablingRoute
   '/new-client-form': typeof NewClientFormRoute
   '/onboarding-form': typeof OnboardingFormRoute
   '/pay': typeof PayRoute
@@ -480,14 +554,20 @@ export interface FileRoutesByTo {
   '/thanks': typeof ThanksRoute
   '/voip-services': typeof VoipServicesRoute
   '/web': typeof WebRoute
+  '/website-design': typeof WebsiteDesignRoute
   '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$': typeof CategorySplatRoute
   '/checklist/pdf-download-2617': typeof ChecklistPdfDownload2617Route
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
+  '/locations/avila-beach': typeof LocationsAvilaBeachRoute
+  '/locations/cayucos': typeof LocationsCayucosRoute
+  '/locations/morro-bay': typeof LocationsMorroBayRoute
+  '/locations/nipomo': typeof LocationsNipomoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/templeton': typeof LocationsTempletonRoute
   '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
   '/services/cloud': typeof ServicesCloudRoute
   '/services/compliance': typeof ServicesComplianceRoute
@@ -510,6 +590,7 @@ export interface FileRoutesById {
   '/althouse-and-meade-remote-work-survey': typeof AlthouseAndMeadeRemoteWorkSurveyRoute
   '/attribution': typeof AttributionRoute
   '/backup-dr': typeof BackupDrRoute
+  '/business-voip': typeof BusinessVoipRoute
   '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
   '/checklist': typeof ChecklistRoute
   '/cloud': typeof CloudRoute
@@ -517,14 +598,17 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
   '/halo-customization-services': typeof HaloCustomizationServicesRoute
+  '/hardware-procurement': typeof HardwareProcurementRoute
   '/have-i-been-hacked': typeof HaveIBeenHackedRoute
   '/holidays': typeof HolidaysRoute
   '/join': typeof JoinRoute
   '/keeper-setup-guide': typeof KeeperSetupGuideRoute
+  '/managed-backup': typeof ManagedBackupRoute
   '/managed-it-services': typeof ManagedItServicesRoute
   '/managed-services': typeof ManagedServicesRoute
   '/media': typeof MediaRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/network-cabling': typeof NetworkCablingRoute
   '/new-client-form': typeof NewClientFormRoute
   '/onboarding-form': typeof OnboardingFormRoute
   '/pay': typeof PayRoute
@@ -543,14 +627,20 @@ export interface FileRoutesById {
   '/thanks': typeof ThanksRoute
   '/voip-services': typeof VoipServicesRoute
   '/web': typeof WebRoute
+  '/website-design': typeof WebsiteDesignRoute
   '/author/$': typeof AuthorSplatRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/category/$': typeof CategorySplatRoute
   '/checklist_/pdf-download-2617': typeof ChecklistPdfDownload2617Route
   '/locations/arroyo-grande': typeof LocationsArroyoGrandeRoute
   '/locations/atascadero': typeof LocationsAtascaderoRoute
+  '/locations/avila-beach': typeof LocationsAvilaBeachRoute
+  '/locations/cayucos': typeof LocationsCayucosRoute
+  '/locations/morro-bay': typeof LocationsMorroBayRoute
+  '/locations/nipomo': typeof LocationsNipomoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/templeton': typeof LocationsTempletonRoute
   '/services_/backup-dr': typeof ServicesBackupDrRouteWithChildren
   '/services_/cloud': typeof ServicesCloudRoute
   '/services_/compliance': typeof ServicesComplianceRoute
@@ -574,6 +664,7 @@ export interface FileRouteTypes {
     | '/althouse-and-meade-remote-work-survey'
     | '/attribution'
     | '/backup-dr'
+    | '/business-voip'
     | '/check-my-email-compliance'
     | '/checklist'
     | '/cloud'
@@ -581,14 +672,17 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cybersecurity'
     | '/halo-customization-services'
+    | '/hardware-procurement'
     | '/have-i-been-hacked'
     | '/holidays'
     | '/join'
     | '/keeper-setup-guide'
+    | '/managed-backup'
     | '/managed-it-services'
     | '/managed-services'
     | '/media'
     | '/microsoft-365'
+    | '/network-cabling'
     | '/new-client-form'
     | '/onboarding-form'
     | '/pay'
@@ -607,14 +701,20 @@ export interface FileRouteTypes {
     | '/thanks'
     | '/voip-services'
     | '/web'
+    | '/website-design'
     | '/author/$'
     | '/blog/$slug'
     | '/category/$'
     | '/checklist/pdf-download-2617'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
+    | '/locations/avila-beach'
+    | '/locations/cayucos'
+    | '/locations/morro-bay'
+    | '/locations/nipomo'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/locations/templeton'
     | '/services/backup-dr'
     | '/services/cloud'
     | '/services/compliance'
@@ -636,6 +736,7 @@ export interface FileRouteTypes {
     | '/althouse-and-meade-remote-work-survey'
     | '/attribution'
     | '/backup-dr'
+    | '/business-voip'
     | '/check-my-email-compliance'
     | '/checklist'
     | '/cloud'
@@ -643,14 +744,17 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cybersecurity'
     | '/halo-customization-services'
+    | '/hardware-procurement'
     | '/have-i-been-hacked'
     | '/holidays'
     | '/join'
     | '/keeper-setup-guide'
+    | '/managed-backup'
     | '/managed-it-services'
     | '/managed-services'
     | '/media'
     | '/microsoft-365'
+    | '/network-cabling'
     | '/new-client-form'
     | '/onboarding-form'
     | '/pay'
@@ -669,14 +773,20 @@ export interface FileRouteTypes {
     | '/thanks'
     | '/voip-services'
     | '/web'
+    | '/website-design'
     | '/author/$'
     | '/blog/$slug'
     | '/category/$'
     | '/checklist/pdf-download-2617'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
+    | '/locations/avila-beach'
+    | '/locations/cayucos'
+    | '/locations/morro-bay'
+    | '/locations/nipomo'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/locations/templeton'
     | '/services/backup-dr'
     | '/services/cloud'
     | '/services/compliance'
@@ -698,6 +808,7 @@ export interface FileRouteTypes {
     | '/althouse-and-meade-remote-work-survey'
     | '/attribution'
     | '/backup-dr'
+    | '/business-voip'
     | '/check-my-email-compliance'
     | '/checklist'
     | '/cloud'
@@ -705,14 +816,17 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cybersecurity'
     | '/halo-customization-services'
+    | '/hardware-procurement'
     | '/have-i-been-hacked'
     | '/holidays'
     | '/join'
     | '/keeper-setup-guide'
+    | '/managed-backup'
     | '/managed-it-services'
     | '/managed-services'
     | '/media'
     | '/microsoft-365'
+    | '/network-cabling'
     | '/new-client-form'
     | '/onboarding-form'
     | '/pay'
@@ -731,14 +845,20 @@ export interface FileRouteTypes {
     | '/thanks'
     | '/voip-services'
     | '/web'
+    | '/website-design'
     | '/author/$'
     | '/blog/$slug'
     | '/category/$'
     | '/checklist_/pdf-download-2617'
     | '/locations/arroyo-grande'
     | '/locations/atascadero'
+    | '/locations/avila-beach'
+    | '/locations/cayucos'
+    | '/locations/morro-bay'
+    | '/locations/nipomo'
     | '/locations/paso-robles'
     | '/locations/san-luis-obispo'
+    | '/locations/templeton'
     | '/services_/backup-dr'
     | '/services_/cloud'
     | '/services_/compliance'
@@ -761,6 +881,7 @@ export interface RootRouteChildren {
   AlthouseAndMeadeRemoteWorkSurveyRoute: typeof AlthouseAndMeadeRemoteWorkSurveyRoute
   AttributionRoute: typeof AttributionRoute
   BackupDrRoute: typeof BackupDrRoute
+  BusinessVoipRoute: typeof BusinessVoipRoute
   CheckMyEmailComplianceRoute: typeof CheckMyEmailComplianceRoute
   ChecklistRoute: typeof ChecklistRoute
   CloudRoute: typeof CloudRoute
@@ -768,14 +889,17 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   CybersecurityRoute: typeof CybersecurityRoute
   HaloCustomizationServicesRoute: typeof HaloCustomizationServicesRoute
+  HardwareProcurementRoute: typeof HardwareProcurementRoute
   HaveIBeenHackedRoute: typeof HaveIBeenHackedRoute
   HolidaysRoute: typeof HolidaysRoute
   JoinRoute: typeof JoinRoute
   KeeperSetupGuideRoute: typeof KeeperSetupGuideRoute
+  ManagedBackupRoute: typeof ManagedBackupRoute
   ManagedItServicesRoute: typeof ManagedItServicesRoute
   ManagedServicesRoute: typeof ManagedServicesRoute
   MediaRoute: typeof MediaRoute
   Microsoft365Route: typeof Microsoft365Route
+  NetworkCablingRoute: typeof NetworkCablingRoute
   NewClientFormRoute: typeof NewClientFormRoute
   OnboardingFormRoute: typeof OnboardingFormRoute
   PayRoute: typeof PayRoute
@@ -794,14 +918,20 @@ export interface RootRouteChildren {
   ThanksRoute: typeof ThanksRoute
   VoipServicesRoute: typeof VoipServicesRoute
   WebRoute: typeof WebRoute
+  WebsiteDesignRoute: typeof WebsiteDesignRoute
   AuthorSplatRoute: typeof AuthorSplatRoute
   BlogSlugRoute: typeof BlogSlugRoute
   CategorySplatRoute: typeof CategorySplatRoute
   ChecklistPdfDownload2617Route: typeof ChecklistPdfDownload2617Route
   LocationsArroyoGrandeRoute: typeof LocationsArroyoGrandeRoute
   LocationsAtascaderoRoute: typeof LocationsAtascaderoRoute
+  LocationsAvilaBeachRoute: typeof LocationsAvilaBeachRoute
+  LocationsCayucosRoute: typeof LocationsCayucosRoute
+  LocationsMorroBayRoute: typeof LocationsMorroBayRoute
+  LocationsNipomoRoute: typeof LocationsNipomoRoute
   LocationsPasoRoblesRoute: typeof LocationsPasoRoblesRoute
   LocationsSanLuisObispoRoute: typeof LocationsSanLuisObispoRoute
+  LocationsTempletonRoute: typeof LocationsTempletonRoute
   ServicesBackupDrRoute: typeof ServicesBackupDrRouteWithChildren
   ServicesCloudRoute: typeof ServicesCloudRoute
   ServicesComplianceRoute: typeof ServicesComplianceRoute
@@ -860,6 +990,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BackupDrRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/business-voip': {
+      id: '/business-voip'
+      path: '/business-voip'
+      fullPath: '/business-voip'
+      preLoaderRoute: typeof BusinessVoipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/check-my-email-compliance': {
       id: '/check-my-email-compliance'
       path: '/check-my-email-compliance'
@@ -909,6 +1046,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HaloCustomizationServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hardware-procurement': {
+      id: '/hardware-procurement'
+      path: '/hardware-procurement'
+      fullPath: '/hardware-procurement'
+      preLoaderRoute: typeof HardwareProcurementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/have-i-been-hacked': {
       id: '/have-i-been-hacked'
       path: '/have-i-been-hacked'
@@ -937,6 +1081,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KeeperSetupGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/managed-backup': {
+      id: '/managed-backup'
+      path: '/managed-backup'
+      fullPath: '/managed-backup'
+      preLoaderRoute: typeof ManagedBackupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/managed-it-services': {
       id: '/managed-it-services'
       path: '/managed-it-services'
@@ -963,6 +1114,13 @@ declare module '@tanstack/react-router' {
       path: '/microsoft-365'
       fullPath: '/microsoft-365'
       preLoaderRoute: typeof Microsoft365RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/network-cabling': {
+      id: '/network-cabling'
+      path: '/network-cabling'
+      fullPath: '/network-cabling'
+      preLoaderRoute: typeof NetworkCablingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/new-client-form': {
@@ -1091,6 +1249,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/website-design': {
+      id: '/website-design'
+      path: '/website-design'
+      fullPath: '/website-design'
+      preLoaderRoute: typeof WebsiteDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/author/$': {
       id: '/author/$'
       path: '/author/$'
@@ -1140,6 +1305,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsAtascaderoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/avila-beach': {
+      id: '/locations/avila-beach'
+      path: '/locations/avila-beach'
+      fullPath: '/locations/avila-beach'
+      preLoaderRoute: typeof LocationsAvilaBeachRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/cayucos': {
+      id: '/locations/cayucos'
+      path: '/locations/cayucos'
+      fullPath: '/locations/cayucos'
+      preLoaderRoute: typeof LocationsCayucosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/morro-bay': {
+      id: '/locations/morro-bay'
+      path: '/locations/morro-bay'
+      fullPath: '/locations/morro-bay'
+      preLoaderRoute: typeof LocationsMorroBayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/nipomo': {
+      id: '/locations/nipomo'
+      path: '/locations/nipomo'
+      fullPath: '/locations/nipomo'
+      preLoaderRoute: typeof LocationsNipomoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/paso-robles': {
       id: '/locations/paso-robles'
       path: '/locations/paso-robles'
@@ -1152,6 +1345,13 @@ declare module '@tanstack/react-router' {
       path: '/locations/san-luis-obispo'
       fullPath: '/locations/san-luis-obispo'
       preLoaderRoute: typeof LocationsSanLuisObispoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/templeton': {
+      id: '/locations/templeton'
+      path: '/locations/templeton'
+      fullPath: '/locations/templeton'
+      preLoaderRoute: typeof LocationsTempletonRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services_/backup-dr': {
@@ -1260,6 +1460,7 @@ const rootRouteChildren: RootRouteChildren = {
   AlthouseAndMeadeRemoteWorkSurveyRoute: AlthouseAndMeadeRemoteWorkSurveyRoute,
   AttributionRoute: AttributionRoute,
   BackupDrRoute: BackupDrRoute,
+  BusinessVoipRoute: BusinessVoipRoute,
   CheckMyEmailComplianceRoute: CheckMyEmailComplianceRoute,
   ChecklistRoute: ChecklistRoute,
   CloudRoute: CloudRoute,
@@ -1267,14 +1468,17 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   CybersecurityRoute: CybersecurityRoute,
   HaloCustomizationServicesRoute: HaloCustomizationServicesRoute,
+  HardwareProcurementRoute: HardwareProcurementRoute,
   HaveIBeenHackedRoute: HaveIBeenHackedRoute,
   HolidaysRoute: HolidaysRoute,
   JoinRoute: JoinRoute,
   KeeperSetupGuideRoute: KeeperSetupGuideRoute,
+  ManagedBackupRoute: ManagedBackupRoute,
   ManagedItServicesRoute: ManagedItServicesRoute,
   ManagedServicesRoute: ManagedServicesRoute,
   MediaRoute: MediaRoute,
   Microsoft365Route: Microsoft365Route,
+  NetworkCablingRoute: NetworkCablingRoute,
   NewClientFormRoute: NewClientFormRoute,
   OnboardingFormRoute: OnboardingFormRoute,
   PayRoute: PayRoute,
@@ -1293,14 +1497,20 @@ const rootRouteChildren: RootRouteChildren = {
   ThanksRoute: ThanksRoute,
   VoipServicesRoute: VoipServicesRoute,
   WebRoute: WebRoute,
+  WebsiteDesignRoute: WebsiteDesignRoute,
   AuthorSplatRoute: AuthorSplatRoute,
   BlogSlugRoute: BlogSlugRoute,
   CategorySplatRoute: CategorySplatRoute,
   ChecklistPdfDownload2617Route: ChecklistPdfDownload2617Route,
   LocationsArroyoGrandeRoute: LocationsArroyoGrandeRoute,
   LocationsAtascaderoRoute: LocationsAtascaderoRoute,
+  LocationsAvilaBeachRoute: LocationsAvilaBeachRoute,
+  LocationsCayucosRoute: LocationsCayucosRoute,
+  LocationsMorroBayRoute: LocationsMorroBayRoute,
+  LocationsNipomoRoute: LocationsNipomoRoute,
   LocationsPasoRoblesRoute: LocationsPasoRoblesRoute,
   LocationsSanLuisObispoRoute: LocationsSanLuisObispoRoute,
+  LocationsTempletonRoute: LocationsTempletonRoute,
   ServicesBackupDrRoute: ServicesBackupDrRouteWithChildren,
   ServicesCloudRoute: ServicesCloudRoute,
   ServicesComplianceRoute: ServicesComplianceRoute,

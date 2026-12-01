@@ -28,7 +28,7 @@ const city: CityPageData = {
   highlights: [
     {
       label: "On-site, same hour",
-      desc: "Most Atascadero offices are a 10-minute drive from our shop. When something breaks, we're there before your coffee gets cold.",
+      desc: "Most Atascadero offices are a 10-minute drive from our Atascadero home office. When something breaks, we're there before your coffee gets cold.",
     },
     {
       label: "Proactive monitoring",
@@ -46,7 +46,7 @@ const city: CityPageData = {
     },
     {
       title: "Healthcare & dental",
-      desc: "HIPAA-compliant networks, secure EHR hosting, and the kind of disaster recovery planning that lets you sleep at night.",
+      desc: "Technical safeguards that support a practice's HIPAA responsibilities, secure EHR hosting, and the kind of disaster recovery planning that lets you sleep at night.",
     },
     {
       title: "Manufacturing & trades",

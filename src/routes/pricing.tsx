@@ -659,7 +659,7 @@ const TIER_NOTES = {
     "Help desk billed at $150/hr. M365 licensing managed separately. No 24/7 security monitoring.",
   pro: "Includes Huntress MDR + 24/7 SOC, DMARC/DKIM, M365 ITDR, 1 hr/server/mo. Out-of-scope T&M at $150/hr.",
   complete:
-    "Unlimited onsite & remote support. Includes ThreatLocker, AVANON, Huntress SAT, quarterly reviews. Managed network & VM backup quoted separately.",
+    "Unlimited onsite & remote support. Includes ThreatLocker, Avanan, Huntress SAT, quarterly reviews. Managed network & VM backup quoted separately.",
 } as const;
 
 type Tier = "basic" | "pro" | "complete";

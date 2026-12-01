@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site/SiteShell";
 import { PageHero, CinematicCTA } from "@/components/site/PageHero";
-import { FaqSection, RelatedLinks } from "@/components/site/ContentSections";
+import { FaqSection } from "@/components/site/ContentSections";
 import { Button } from "@/components/ui/button";
 import type { Faq } from "@/lib/local-seo";
 
@@ -45,7 +45,6 @@ export function ServiceDetailPage({ data }: { data: ServiceDetailData }) {
         </div>
       </section>
       <FaqSection faqs={data.faqs} />
-      <RelatedLinks />
       <CinematicCTA title="Talk to the engineers who run your IT." subtitle="Start with your current systems, your team's day-to-day needs, and a practical plan." ctaLabel="Get in touch" />
     </SiteShell>
   );

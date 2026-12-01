@@ -15,8 +15,13 @@ Legal name: Central Coast Digital Solution, LLC. Headquarters: 7700 Santa Ynez A
 - [About](/about): Company history since 2015, team bios, and local roots.
 - [AI Solutions](/ai-solutions): AI implementation and consulting — automation, workflow integration, and practical AI for small businesses.
 - [Contact](/contact): Phone, email, hours, address, and contact form.
+- [Managed Backup & Disaster Recovery](/managed-backup): Local managed backup for SLO County and Central Coast businesses — business continuity, data, email and cloud recovery, near-instant server restoration; included with managed IT or available on its own.
+- [Business VoIP](/business-voip): Cloud phone systems for SLO County businesses — cloud PBX, SMS and video, fiber + LTE failover (fiber availability depends on location), SD-WAN, supported by the same team that runs your network.
 - [Microsoft 365 Management](/microsoft-365): Tenant administration, licensing, SharePoint, Exchange, MFA, migrations, and cloud data backup for Central Coast firms.
-- [Cybersecurity](/cybersecurity): Managed EDR, email security, MFA, patching, awareness training, and insurer or HIPAA documentation support.
+- [Cybersecurity](/cybersecurity): Managed EDR backed by a 24/7/365 SOC partner, email security, MFA, patching, awareness training, and insurer or HIPAA documentation support.
+- [Website Design](/website-design): Website design, development, and hosting for SLO County businesses, coordinated with domain and email; scoped in the agreement.
+- [Network Cabling](/network-cabling): Structured cabling planning, path review, installation, and organization for Central Coast business networks.
+- [Hardware Procurement](/hardware-procurement): Sourcing business computers, servers, and network equipment as part of lifecycle planning, with setup when agreed.
 - [Blog](/blog): Public technology articles and company updates.
 - [Privacy](/privacy): Inquiry information, service providers, analytics, cookies, and California privacy requests.
 - [Terms](/terms): Website use, estimates, inquiries, and third-party services.
@@ -26,4 +31,9 @@ Legal name: Central Coast Digital Solution, LLC. Headquarters: 7700 Santa Ynez A
 - [Atascadero IT Support](/locations/atascadero): Headquarters — same-hour on-site response for North County businesses.
 - [Paso Robles IT Support](/locations/paso-robles): Wine country IT, POS, WiFi, and 24/7 monitoring.
 - [San Luis Obispo IT Support](/locations/san-luis-obispo): Downtown SLO, Cal Poly area, healthcare, and hospitality IT.
-- [Arroyo Grande IT Support](/locations/arroyo-grande): Original Five Cities coverage for the Village, agriculture, medical offices, and coastal retail and hospitality in Grover Beach, Pismo Beach, and Oceano.
+- [Arroyo Grande & Five Cities IT Support](/locations/arroyo-grande): Five Cities coverage for Arroyo Grande, Grover Beach, Oceano, Pismo Beach, and Shell Beach — typically same-day on-site.
+- [Templeton IT Support](/locations/templeton): HIPAA-aware IT for Templeton medical offices and clinics, plus Main Street businesses — typically within-the-hour North County on-site support.
+- [Morro Bay IT Support](/locations/morro-bay): Morro Bay, Los Osos, and Baywood — managed IT, Microsoft 365, and typically same-day on-site visits.
+- [Nipomo IT Support](/locations/nipomo): Nipomo and South County agriculture, ranching, and professional offices — typically same-day on-site.
+- [Cayucos IT Support](/locations/cayucos): Ocean Avenue shops, restaurants, inns, and home-based businesses in Cayucos — typically same-day on-site.
+- [Avila Beach IT Support](/locations/avila-beach): Front Street, the promenade, and Port San Luis area businesses in Avila Beach — typically same-day on-site.

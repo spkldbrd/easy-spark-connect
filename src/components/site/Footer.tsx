@@ -51,9 +51,12 @@ export function Footer() {
               <li><Link to="/managed-it-services" className="hover:text-white">Managed IT</Link></li>
               <li><Link to="/cybersecurity" className="hover:text-white">Cybersecurity</Link></li>
               <li><Link to="/microsoft-365" className="hover:text-white">Cloud & Microsoft 365</Link></li>
-              <li><a href="/#services" className="hover:text-white">Backup & Disaster Recovery</a></li>
-              <li><a href="/#services" className="hover:text-white">Business VoIP</a></li>
+              <li><Link to="/managed-backup" className="hover:text-white">Backup & Disaster Recovery</Link></li>
+              <li><Link to="/business-voip" className="hover:text-white">Business VoIP</Link></li>
               <li><Link to="/ai-solutions" className="hover:text-white">AI Solutions</Link></li>
+              <li><Link to="/website-design" className="hover:text-white">Website Design</Link></li>
+              <li><Link to="/network-cabling" className="hover:text-white">Network Cabling</Link></li>
+              <li><Link to="/hardware-procurement" className="hover:text-white">Hardware Procurement</Link></li>
             </ul>
           </div>
           <div>
@@ -88,16 +91,19 @@ export function Footer() {
           >
             {([
               { label: "Atascadero", to: "/locations/atascadero" },
-              { label: "Templeton" },
+              { label: "Templeton", to: "/locations/templeton" },
               { label: "Paso Robles", to: "/locations/paso-robles" },
               { label: "Santa Margarita" },
               { label: "San Luis Obispo", to: "/locations/san-luis-obispo" },
-              { label: "Morro Bay" },
-              { label: "Cayucos" },
-              { label: "Avila Beach" },
-              { label: "Pismo Beach" },
-              { label: "Grover Beach" },
+              { label: "Morro Bay", to: "/locations/morro-bay" },
+              { label: "Cayucos", to: "/locations/cayucos" },
+              { label: "Avila Beach", to: "/locations/avila-beach" },
+              { label: "Shell Beach", to: "/locations/arroyo-grande" },
+              { label: "Pismo Beach", to: "/locations/arroyo-grande" },
+              { label: "Grover Beach", to: "/locations/arroyo-grande" },
+              { label: "Oceano", to: "/locations/arroyo-grande" },
               { label: "Arroyo Grande", to: "/locations/arroyo-grande" },
+              { label: "Nipomo", to: "/locations/nipomo" },
             ] as const).map((c, i, arr) => (
               <span key={c.label} className="flex items-center gap-1">
                 {"to" in c ? (

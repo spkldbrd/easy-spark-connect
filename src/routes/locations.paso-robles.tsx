@@ -17,7 +17,7 @@ const city: CityPageData = {
         network outage costs at 4pm on a Saturday.
       </p>
       <p>
-        Our Atascadero shop is a twelve-minute drive up the 101. When you
+        Our Atascadero headquarters is a twelve-minute drive up the 101. When you
         call, a real engineer is en route within the hour, not next Tuesday.
       </p>
     </>

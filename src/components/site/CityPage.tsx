@@ -3,7 +3,7 @@ import { ArrowRight, MapPin, Clock, Phone } from "lucide-react";
 import type { ReactNode } from "react";
 import { SiteShell } from "@/components/site/SiteShell";
 import { CinematicCTA } from "@/components/site/PageHero";
-import { FaqSection, RelatedLinks } from "@/components/site/ContentSections";
+import { FaqSection } from "@/components/site/ContentSections";
 import type { Faq } from "@/lib/local-seo";
 
 export type CityPageData = {
@@ -28,6 +28,8 @@ export type CityPageData = {
   /** Explicit city-specific response; never infer central/south county from North County. */
   responseCopy?: string;
   faqs?: Faq[];
+  /** Optional grouped-community section (e.g. the Five Cities, Los Osos / Baywood) */
+  areaSection?: { title: string; intro: string; places: { name: string; desc: ReactNode }[] };
 };
 
 export function CityPage({ city }: { city: CityPageData }) {
@@ -149,6 +151,23 @@ export function CityPage({ city }: { city: CityPageData }) {
         </div>
       </section>
 
+      {city.areaSection && (
+        <section className="bg-background py-24">
+          <div className="mx-auto max-w-5xl px-6">
+            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">{city.areaSection.title}</h2>
+            <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">{city.areaSection.intro}</p>
+            <div className="mt-12 grid gap-x-12 gap-y-10 sm:grid-cols-2">
+              {city.areaSection.places.map((pl) => (
+                <div key={pl.name} className="border-t border-border pt-6">
+                  <h3 className="font-display text-xl font-semibold tracking-[-0.02em]">{pl.name}</h3>
+                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">{pl.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Neighborhoods — proves locality */}
       <section className="bg-background py-24">
         <div className="mx-auto max-w-5xl px-6">
@@ -169,7 +188,6 @@ export function CityPage({ city }: { city: CityPageData }) {
       </section>
 
       {city.faqs && <FaqSection faqs={city.faqs} title={`IT support questions in ${city.name}.`} />}
-      <RelatedLinks cityName={city.name} />
 
       <CinematicCTA
         title={`Need IT in ${city.name}?`}

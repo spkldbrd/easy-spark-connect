@@ -23,7 +23,7 @@ const serviceTabs: Array<{
   title: string;
   body: string;
   bullets: string[];
-  learnMore?: "/managed-it-services" | "/ai-solutions";
+  learnMore?: "/managed-it-services" | "/ai-solutions" | "/cybersecurity" | "/microsoft-365" | "/managed-backup" | "/business-voip";
 }> = [
   {
     key: "managed",
@@ -41,8 +41,9 @@ const serviceTabs: Array<{
     image: svcSecurity,
     eyebrow: "Defense in depth",
     title: "Modern threats, neutralized in real time.",
-    body: "Managed EDR, a 24/7 SOC, phishing-resistant MFA and continuous training. Built to stop ransomware before it reaches your data.",
-    bullets: ["Managed EDR + SOC", "Email & identity hardening", "Security awareness training"],
+    body: "Managed EDR backed by a 24/7/365 SOC partner, phishing-resistant MFA and continuous training — with 24/7 SOC coverage also available for remote monitoring (RMM).",
+    bullets: ["EDR backed by a 24/7/365 SOC partner", "Email & identity hardening", "Security awareness training"],
+    learnMore: "/cybersecurity",
   },
   {
     key: "cloud",
@@ -52,15 +53,17 @@ const serviceTabs: Array<{
     title: "Cloud designed, migrated, and tuned for you.",
     body: "From tenant hardening to cost optimization — get the cloud you were promised, without the surprise invoices.",
     bullets: ["Microsoft 365 rollout", "Azure cost optimization", "Identity & SSO"],
+    learnMore: "/microsoft-365",
   },
   {
     key: "backup",
     label: "Backup & Disaster Recovery",
     image: svcBackup,
     eyebrow: "Recovery first",
-    title: "Immutable backups. Tested recovery.",
-    body: "A 3-2-1-1 backup posture with annual disaster recovery drills. Ransomware can't touch what it can't reach.",
-    bullets: ["Image-based + cloud", "RPO/RTO under 1 hour", "Annual DR testing"],
+    title: "Business continuity. Tested recovery.",
+    body: "Full backup of servers, workstations, cloud, and email — with near-instant server restoration, regularly tested backups, and a written recovery plan.",
+    bullets: ["Data & email recovery", "Cloud recovery", "Near-instant server restoration"],
+    learnMore: "/managed-backup",
   },
   {
     key: "voip",
@@ -68,8 +71,9 @@ const serviceTabs: Array<{
     image: svcVoip,
     eyebrow: "Voice + connectivity",
     title: "Crystal-clear calls. Anywhere your team works.",
-    body: "Cloud PBX, SMS, video and SD-WAN — designed and supported by the same team that runs your network.",
-    bullets: ["Cloud PBX", "SMS & video", "Fiber + LTE failover"],
+    body: "Cloud PBX, SMS, video and SD-WAN — designed and supported by the same team that runs your network. Fiber availability depends on your location.",
+    bullets: ["Cloud PBX", "SMS & video", "Fiber + LTE failover", "SD-WAN"],
+    learnMore: "/business-voip",
   },
   {
     key: "ai",
@@ -423,12 +427,12 @@ function HomePage() {
           </div>
 
           <div className="mt-16 flex justify-center">
-            <div className="flex w-full max-w-5xl gap-1 overflow-x-auto rounded-full border border-border bg-surface p-1.5">
+            <div className="flex w-full max-w-6xl gap-1 overflow-x-auto rounded-full border border-border bg-surface p-1.5 lg:overflow-visible">
               {serviceTabs.map((t, i) => (
                 <button
                   key={t.key}
                   onClick={() => setActiveService(i)}
-                  className={`flex-1 whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-medium transition ${
+                  className={`flex-1 whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-medium transition xl:px-5 ${
                     i === activeService
                       ? "bg-foreground text-background shadow-soft"
                       : "text-muted-foreground hover:text-foreground"

@@ -1,8 +1,17 @@
 import { SITE } from "@/lib/seo";
 
-export type Faq = { q: string; a: string; to?: "/microsoft-365" | "/cybersecurity"; linkLabel?: string };
+export type Faq = { q: string; a: string; to?: "/microsoft-365" | "/cybersecurity" | "/managed-backup" | "/managed-it-services" | "/business-voip" | "/ai-solutions" | "/website-design" | "/network-cabling" | "/hardware-procurement"; linkLabel?: string };
 
-export function businessJsonLd(city?: string) {
+export type AreaInput = string | Record<string, unknown> | (string | Record<string, unknown>)[];
+
+/** City names become City entities; objects pass through (e.g. AdministrativeArea, Country). */
+export function areaServedJsonLd(area?: AreaInput) {
+  if (!area || (Array.isArray(area) && area.length === 0)) return { "@type": "AdministrativeArea", name: "San Luis Obispo County" };
+  const one = (a: string | Record<string, unknown>) => (typeof a === "string" ? { "@type": "City", name: a } : a);
+  return Array.isArray(area) ? (area as (string | Record<string, unknown>)[]).map(one) : one(area);
+}
+
+export function businessJsonLd(city?: AreaInput) {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -20,13 +29,11 @@ export function businessJsonLd(city?: string) {
       postalCode: "93422",
       addressCountry: "US",
     },
-    areaServed: city
-      ? { "@type": "City", name: city }
-      : { "@type": "AdministrativeArea", name: "San Luis Obispo County" },
+    areaServed: areaServedJsonLd(city),
   };
 }
 
-export function serviceJsonLd(name: string, path: string, description: string, city?: string) {
+export function serviceJsonLd(name: string, path: string, description: string, city?: AreaInput) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -35,9 +42,7 @@ export function serviceJsonLd(name: string, path: string, description: string, c
     url: `${SITE.url}${path}`,
     description,
     provider: businessJsonLd(city),
-    areaServed: city
-      ? { "@type": "City", name: city }
-      : { "@type": "AdministrativeArea", name: "San Luis Obispo County" },
+    areaServed: areaServedJsonLd(city),
   };
 }
 
