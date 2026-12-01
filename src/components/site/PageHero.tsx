@@ -8,6 +8,7 @@ export function PageHero({
   meta,
   videoSrc,
   imageSrc,
+  imageAlt = "",
   ctaLabel,
   ctaTo,
 }: {
@@ -20,6 +21,8 @@ export function PageHero({
   videoSrc?: string;
   /** Optional background image override (defaults to heroOrb) */
   imageSrc?: string;
+  /** Description for meaningful imagery; leave empty for decorative backgrounds. */
+  imageAlt?: string;
   /** Optional CTA button rendered under the subtitle */
   ctaLabel?: string;
   ctaTo?: string;
@@ -39,7 +42,7 @@ export function PageHero({
       ) : imageSrc ? (
         <img
           src={imageSrc}
-          alt=""
+          alt={imageAlt}
           className="pointer-events-none absolute inset-y-0 right-0 left-[30%] h-full w-[70%] object-cover object-top"
         />
       ) : (

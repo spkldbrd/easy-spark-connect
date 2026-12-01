@@ -9,6 +9,7 @@ export type ServiceDetailData = {
   title: string;
   subtitle: string;
   image: string;
+  imageAlt?: string;
   meta: string[];
   introTitle: string;
   intro: string[];
@@ -21,7 +22,7 @@ export type ServiceDetailData = {
 export function ServiceDetailPage({ data }: { data: ServiceDetailData }) {
   return (
     <SiteShell overDark>
-      <PageHero eyebrow="Digital Solution · San Luis Obispo County" title={data.title} subtitle={data.subtitle} imageSrc={data.image} meta={data.meta} />
+      <PageHero eyebrow="Digital Solution · San Luis Obispo County" title={data.title} subtitle={data.subtitle} imageSrc={data.image} imageAlt={data.imageAlt ?? ""} meta={data.meta} />
       <section className="bg-background py-20 sm:py-24">
         <div className="mx-auto max-w-5xl px-6">
           <h2 className="max-w-3xl text-3xl font-semibold tracking-normal sm:text-4xl">{data.introTitle}</h2>

@@ -13,6 +13,7 @@ const data: ServiceDetailData = {
   title: "Website design & development for Central Coast businesses.",
   subtitle: "A website built and hosted by the team that already manages your domain, email, and network.",
   image,
+  imageAlt: "Turquoise cloud illustration representing cloud-based website hosting.",
   meta: ["Design & development", "Website hosting", "Domain & email coordination"],
   introTitle: "Your website is part of your IT.",
   intro: [

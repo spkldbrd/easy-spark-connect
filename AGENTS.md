@@ -7,3 +7,4 @@
 - Registration aliases use server handlers with relative 301 Location headers so previews remain on their current origin.
 - Legacy WordPress URLs use an exact shared redirect map and thin server-only GET/HEAD routes; keep child aliases unnested from legacy parents so current pages and unknown URLs remain unaffected.- Individual service pages (e.g. /managed-backup, /business-voip) use ServiceDetailPage; /managed-it-services stays the hub layout. Why: consistent look and no one-off layouts.
 - /pricing is direct-URL only: noindex, not in the sitemap, and no user-facing links or calculator mentions anywhere else. Why: internal/client sharing only.
+- ServiceDetailPage passes route-owned imageAlt to PageHero; empty alt is reserved for decorative imagery so meaningful service images can be described without changing other pages.
