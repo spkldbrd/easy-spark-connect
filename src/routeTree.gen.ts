@@ -19,6 +19,7 @@ import { Route as BusinessVoipRouteImport } from './routes/business-voip'
 import { Route as CheckMyEmailComplianceRouteImport } from './routes/check-my-email-compliance'
 import { Route as ChecklistRouteImport } from './routes/checklist'
 import { Route as CloudRouteImport } from './routes/cloud'
+import { Route as CloudServicesRouteImport } from './routes/cloud-services'
 import { Route as ComplianceRouteImport } from './routes/compliance'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
@@ -129,6 +130,11 @@ const ChecklistRoute = ChecklistRouteImport.update({
 const CloudRoute = CloudRouteImport.update({
   id: '/cloud',
   path: '/cloud',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CloudServicesRoute = CloudServicesRouteImport.update({
+  id: '/cloud-services',
+  path: '/cloud-services',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ComplianceRoute = ComplianceRouteImport.update({
@@ -449,6 +455,7 @@ export interface FileRoutesByFullPath {
   '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
   '/checklist': typeof ChecklistRoute
   '/cloud': typeof CloudRoute
+  '/cloud-services': typeof CloudServicesRoute
   '/compliance': typeof ComplianceRoute
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
@@ -521,6 +528,7 @@ export interface FileRoutesByTo {
   '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
   '/checklist': typeof ChecklistRoute
   '/cloud': typeof CloudRoute
+  '/cloud-services': typeof CloudServicesRoute
   '/compliance': typeof ComplianceRoute
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
@@ -594,6 +602,7 @@ export interface FileRoutesById {
   '/check-my-email-compliance': typeof CheckMyEmailComplianceRoute
   '/checklist': typeof ChecklistRoute
   '/cloud': typeof CloudRoute
+  '/cloud-services': typeof CloudServicesRoute
   '/compliance': typeof ComplianceRoute
   '/contact': typeof ContactRoute
   '/cybersecurity': typeof CybersecurityRoute
@@ -668,6 +677,7 @@ export interface FileRouteTypes {
     | '/check-my-email-compliance'
     | '/checklist'
     | '/cloud'
+    | '/cloud-services'
     | '/compliance'
     | '/contact'
     | '/cybersecurity'
@@ -740,6 +750,7 @@ export interface FileRouteTypes {
     | '/check-my-email-compliance'
     | '/checklist'
     | '/cloud'
+    | '/cloud-services'
     | '/compliance'
     | '/contact'
     | '/cybersecurity'
@@ -812,6 +823,7 @@ export interface FileRouteTypes {
     | '/check-my-email-compliance'
     | '/checklist'
     | '/cloud'
+    | '/cloud-services'
     | '/compliance'
     | '/contact'
     | '/cybersecurity'
@@ -885,6 +897,7 @@ export interface RootRouteChildren {
   CheckMyEmailComplianceRoute: typeof CheckMyEmailComplianceRoute
   ChecklistRoute: typeof ChecklistRoute
   CloudRoute: typeof CloudRoute
+  CloudServicesRoute: typeof CloudServicesRoute
   ComplianceRoute: typeof ComplianceRoute
   ContactRoute: typeof ContactRoute
   CybersecurityRoute: typeof CybersecurityRoute
@@ -1016,6 +1029,13 @@ declare module '@tanstack/react-router' {
       path: '/cloud'
       fullPath: '/cloud'
       preLoaderRoute: typeof CloudRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cloud-services': {
+      id: '/cloud-services'
+      path: '/cloud-services'
+      fullPath: '/cloud-services'
+      preLoaderRoute: typeof CloudServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/compliance': {
@@ -1464,6 +1484,7 @@ const rootRouteChildren: RootRouteChildren = {
   CheckMyEmailComplianceRoute: CheckMyEmailComplianceRoute,
   ChecklistRoute: ChecklistRoute,
   CloudRoute: CloudRoute,
+  CloudServicesRoute: CloudServicesRoute,
   ComplianceRoute: ComplianceRoute,
   ContactRoute: ContactRoute,
   CybersecurityRoute: CybersecurityRoute,

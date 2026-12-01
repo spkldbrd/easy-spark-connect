@@ -6,6 +6,7 @@ export const LEGACY_REDIRECTS: Readonly<Record<string, string>> = {
   "/check-my-email-compliance": "/blog/email-deliverability-changes-what-you-need-to-know",
   "/althouse-and-meade-remote-work-survey": "/contact",
   "/cloud": "/microsoft-365",
+  "/cloud-services": "/microsoft-365",
   "/services/cloud": "/microsoft-365",
   "/have-i-been-hacked": "/cybersecurity",
   "/checklist": "/blog/work-from-home-solutions",
