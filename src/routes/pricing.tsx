@@ -85,7 +85,7 @@ function PricingPage() {
         eyebrow="Pricing"
         title={
           <>
-            Simple, honest pricing
+            Simple, honest pricing{" "}
             <br />
             <span className="bg-gradient-to-r from-white via-cyan to-[oklch(0.7_0.18_220)] bg-clip-text text-transparent">
               built for your size.

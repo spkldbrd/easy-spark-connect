@@ -103,7 +103,7 @@ function AboutPage() {
         eyebrow="About us"
         title={
           <>
-            Your local IT partner.
+            Your local IT partner.{" "}
             <br />
             <span className="bg-gradient-to-r from-white via-cyan to-[oklch(0.7_0.18_220)] bg-clip-text text-transparent">
               Since 2015.

@@ -55,10 +55,10 @@ export function CityPage({ city }: { city: CityPageData }) {
           </div>
 
           <h1 className="mt-10 max-w-5xl font-display text-[clamp(2.5rem,7vw,6.5rem)] font-semibold leading-[0.92] tracking-[-0.05em]">
-            Managed IT
+            Managed IT{" "}
             <br />
             <span className="text-white/55">services in</span>{" "}
-            <span className="italic text-cyan">{city.name}.</span>
+            <span className="italic text-cyan">{city.name}.</span>{" "}
             <br />
             <span className="text-white/55">{city.tagline}</span>
           </h1>

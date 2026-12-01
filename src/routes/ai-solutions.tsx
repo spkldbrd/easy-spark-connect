@@ -135,7 +135,7 @@ function AiSolutionsPage() {
         imageSrc={aiHero}
         title={
           <>
-            AI your team will
+            AI your team will{" "}
             <br />
             <span className="bg-gradient-to-r from-white via-cyan to-[oklch(0.7_0.18_220)] bg-clip-text text-transparent">
               actually use.

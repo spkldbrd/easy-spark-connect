@@ -203,7 +203,7 @@ function ManagedItServicesPage() {
             San Luis Obispo County · Since 2015
           </span>
           <h1 className="mt-8 max-w-5xl font-display text-[clamp(2.5rem,7vw,6rem)] font-semibold leading-[0.94] tracking-[-0.05em]">
-            Managed IT services
+            Managed IT services{" "}
             <br />
             <span className="text-white/55">for businesses that</span>{" "}
             <span className="italic text-cyan">can't afford downtime.</span>

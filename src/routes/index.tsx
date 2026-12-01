@@ -190,9 +190,9 @@ const heroSlides: HeroSlide[] = [
     location: "SLO · CA",
     headline: (
       <>
-        The IT team
+        The IT team{" "}
         <br />
-        that actually
+        that actually{" "}
         <br />
         <span className="italic text-cyan">shows up.</span>
       </>
@@ -215,9 +215,9 @@ const heroSlides: HeroSlide[] = [
     location: "On-site · Central Coast",
     headline: (
       <>
-        The face you'll
+        The face you'll{" "}
         <br />
-        actually <span className="italic text-cyan">see</span>
+        actually <span className="italic text-cyan">see</span>{" "}
         <br />
         when it matters.
       </>
@@ -241,9 +241,9 @@ const heroSlides: HeroSlide[] = [
     location: "Paso · SLO · Pismo",
     headline: (
       <>
-        The number
+        The number{" "}
         <br />
-        you'll <span className="italic text-cyan">actually</span>
+        you'll <span className="italic text-cyan">actually</span>{" "}
         <br />
         save in your phone.
       </>
@@ -402,7 +402,7 @@ function HomePage() {
                   </div>
                 </div>
                 <div className="text-right text-[10px] uppercase tracking-[0.22em] text-white/50">
-                  {slide.captionMetaTop}
+                  {slide.captionMetaTop}{" "}
                   <br />
                   {slide.captionMetaBottom}
                 </div>
@@ -601,7 +601,7 @@ function HomePage() {
         <div className="mx-auto max-w-5xl px-6">
           <div className="flex flex-col items-start justify-between gap-10 lg:flex-row lg:items-end">
             <h2 className="font-display text-5xl font-semibold tracking-[-0.04em] sm:text-7xl">
-              Coffee's on us.
+              Coffee's on us.{" "}
               <br />
               <span className="text-white/40">Bring your IT headaches.</span>
             </h2>
