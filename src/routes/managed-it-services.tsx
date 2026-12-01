@@ -7,7 +7,7 @@ import { businessJsonLd } from "@/lib/local-seo";
 
 const TITLE = "Managed IT Services for SLO County Businesses";
 const DESCRIPTION =
-  "Managed IT services for San Luis Obispo County: local helpdesk, cybersecurity, Microsoft 365, and backups from Atascadero engineers serving businesses since 2015.";
+  "IT for Central Coast small and mid-sized businesses, from a handful of users to a few hundred. Local managed IT, cybersecurity, and cloud support.";
 
 const pillars = [
   {
@@ -83,7 +83,7 @@ const faqs = [
   },
   {
     q: "Do you offer IT support for small businesses?",
-    a: "Yes. Small businesses are our focus, and we also welcome mid-sized and enterprise organizations. There is no fixed upper limit on user count. Very small teams (1–4 users) use our Managed Micro plan; larger organizations can discuss a managed IT agreement tailored to their environment, security requirements, and support needs.",
+    a: "IT for Central Coast small and mid-sized businesses, from a handful of users to a few hundred. Very small teams (1–4 users) use our Managed Micro plan; managed IT agreements are tailored to your environment, security requirements, and support needs.",
   },
   {
     q: "How fast do you respond?",
@@ -205,7 +205,7 @@ function ManagedItServicesPage() {
             <p>Our North County headquarters is at 7700 Santa Ynez Ave in Atascadero. That puts the engineers who answer your helpdesk calls close to your actual office: same-hour on-site in Atascadero, Paso Robles, and Templeton; same-day support in San Luis Obispo, with weekly scheduled SLO visits. South County and the Five Cities are typically same-day, not our North County hour-based service area.</p>
             <p>Local support matters when a problem cannot be resolved remotely: a failed switch in a medical office, WiFi coverage in a historic storefront, or a workstation that must be replaced before a client meeting. We can coordinate building access and application vendors with the same team that knows your network.</p>
             <p>Professional services and medical teams need controlled access to client and patient records. Wineries need seasonal account management and dependable tasting-room systems. Hospitality businesses need guest connectivity kept separate from office operations. We build the managed IT plan around those working patterns rather than treat every SLO County business as an interchangeable office.</p>
-            <p>Small businesses are our focus, but size is not a cutoff. We welcome mid-sized and enterprise organizations throughout San Luis Obispo County, with managed IT agreements scoped to your environment and support needs.</p>
+            <p>IT for Central Coast small and mid-sized businesses, from a handful of users to a few hundred. Managed IT agreements are scoped to your environment and support needs.</p>
           </div>
         </div>
       </section>

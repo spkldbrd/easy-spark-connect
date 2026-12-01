@@ -11,3 +11,4 @@ roadmap.md
 - [x] Add guarded GA4 lead, phone, email, and CTA events; verify this draft without publishing (form delivery simulated locally; no real emails sent)
 - [x] Add legacy WordPress page/archive 301 redirects; all 57 tests pass, curl confirms GET/HEAD and trailing-slash 301s plus unchanged current pages; nothing published.
 - [x] Remove the 150-user ceiling from managed IT content, FAQ structured data, and AI-facing business summary; retain small-business focus while welcoming enterprise inquiries.
+- [x] Apply the agreed Central Coast small and mid-sized business wording consistently across the homepage, managed IT page, FAQ, metadata, and llms.txt.

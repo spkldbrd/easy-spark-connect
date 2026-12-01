@@ -88,7 +88,7 @@ export const Route = createFileRoute("/")({
     buildSeo({
       title: "The IT team that actually shows up",
       description:
-        "Boutique managed IT services, cybersecurity, and AI for businesses on California's Central Coast. Real engineers, real conversations, real outcomes since 2015.",
+        "IT for Central Coast small and mid-sized businesses, from a handful of users to a few hundred. Managed IT, cybersecurity, and AI since 2015.",
       path: "/",
       jsonLd: {
         "@context": "https://schema.org",
@@ -104,7 +104,7 @@ export const Route = createFileRoute("/")({
         priceRange: "$$",
         foundingDate: "2015",
         description:
-          "Boutique managed IT services, cybersecurity, and AI for businesses on California's Central Coast. Real engineers, real conversations, real outcomes since 2015.",
+          "IT for Central Coast small and mid-sized businesses, from a handful of users to a few hundred. Managed IT, cybersecurity, and AI since 2015.",
         founder: {
           "@type": "Person",
           name: "William Steffenauer",
@@ -309,6 +309,9 @@ function HomePage() {
               </h1>
 
               <p className="mt-10 max-w-xl text-lg text-white/70 sm:text-xl">
+                IT for Central Coast small and mid-sized businesses, from a handful of users to a few hundred.
+              </p>
+              <p className="mt-5 max-w-xl text-lg text-white/70 sm:text-xl">
                 {slide.body}
               </p>
 
