@@ -63,10 +63,14 @@ import { Route as LocationsArroyoGrandeRouteImport } from './routes/locations.ar
 import { Route as LocationsAtascaderoRouteImport } from './routes/locations.atascadero'
 import { Route as LocationsAvilaBeachRouteImport } from './routes/locations.avila-beach'
 import { Route as LocationsCayucosRouteImport } from './routes/locations.cayucos'
+import { Route as LocationsGroverBeachRouteImport } from './routes/locations.grover-beach'
 import { Route as LocationsMorroBayRouteImport } from './routes/locations.morro-bay'
 import { Route as LocationsNipomoRouteImport } from './routes/locations.nipomo'
+import { Route as LocationsOceanoRouteImport } from './routes/locations.oceano'
 import { Route as LocationsPasoRoblesRouteImport } from './routes/locations.paso-robles'
+import { Route as LocationsPismoBeachRouteImport } from './routes/locations.pismo-beach'
 import { Route as LocationsSanLuisObispoRouteImport } from './routes/locations.san-luis-obispo'
+import { Route as LocationsShellBeachRouteImport } from './routes/locations.shell-beach'
 import { Route as LocationsTempletonRouteImport } from './routes/locations.templeton'
 import { Route as ServicesBackupDrRouteImport } from './routes/services_.backup-dr'
 import { Route as ServicesCloudRouteImport } from './routes/services_.cloud'
@@ -354,6 +358,11 @@ const LocationsCayucosRoute = LocationsCayucosRouteImport.update({
   path: '/locations/cayucos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsGroverBeachRoute = LocationsGroverBeachRouteImport.update({
+  id: '/locations/grover-beach',
+  path: '/locations/grover-beach',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsMorroBayRoute = LocationsMorroBayRouteImport.update({
   id: '/locations/morro-bay',
   path: '/locations/morro-bay',
@@ -364,14 +373,29 @@ const LocationsNipomoRoute = LocationsNipomoRouteImport.update({
   path: '/locations/nipomo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsOceanoRoute = LocationsOceanoRouteImport.update({
+  id: '/locations/oceano',
+  path: '/locations/oceano',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsPasoRoblesRoute = LocationsPasoRoblesRouteImport.update({
   id: '/locations/paso-robles',
   path: '/locations/paso-robles',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsPismoBeachRoute = LocationsPismoBeachRouteImport.update({
+  id: '/locations/pismo-beach',
+  path: '/locations/pismo-beach',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsSanLuisObispoRoute = LocationsSanLuisObispoRouteImport.update({
   id: '/locations/san-luis-obispo',
   path: '/locations/san-luis-obispo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsShellBeachRoute = LocationsShellBeachRouteImport.update({
+  id: '/locations/shell-beach',
+  path: '/locations/shell-beach',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LocationsTempletonRoute = LocationsTempletonRouteImport.update({
@@ -498,10 +522,14 @@ export interface FileRoutesByFullPath {
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/avila-beach': typeof LocationsAvilaBeachRoute
   '/locations/cayucos': typeof LocationsCayucosRoute
+  '/locations/grover-beach': typeof LocationsGroverBeachRoute
   '/locations/morro-bay': typeof LocationsMorroBayRoute
   '/locations/nipomo': typeof LocationsNipomoRoute
+  '/locations/oceano': typeof LocationsOceanoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
+  '/locations/pismo-beach': typeof LocationsPismoBeachRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/shell-beach': typeof LocationsShellBeachRoute
   '/locations/templeton': typeof LocationsTempletonRoute
   '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
   '/services/cloud': typeof ServicesCloudRoute
@@ -571,10 +599,14 @@ export interface FileRoutesByTo {
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/avila-beach': typeof LocationsAvilaBeachRoute
   '/locations/cayucos': typeof LocationsCayucosRoute
+  '/locations/grover-beach': typeof LocationsGroverBeachRoute
   '/locations/morro-bay': typeof LocationsMorroBayRoute
   '/locations/nipomo': typeof LocationsNipomoRoute
+  '/locations/oceano': typeof LocationsOceanoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
+  '/locations/pismo-beach': typeof LocationsPismoBeachRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/shell-beach': typeof LocationsShellBeachRoute
   '/locations/templeton': typeof LocationsTempletonRoute
   '/services/backup-dr': typeof ServicesBackupDrRouteWithChildren
   '/services/cloud': typeof ServicesCloudRoute
@@ -645,10 +677,14 @@ export interface FileRoutesById {
   '/locations/atascadero': typeof LocationsAtascaderoRoute
   '/locations/avila-beach': typeof LocationsAvilaBeachRoute
   '/locations/cayucos': typeof LocationsCayucosRoute
+  '/locations/grover-beach': typeof LocationsGroverBeachRoute
   '/locations/morro-bay': typeof LocationsMorroBayRoute
   '/locations/nipomo': typeof LocationsNipomoRoute
+  '/locations/oceano': typeof LocationsOceanoRoute
   '/locations/paso-robles': typeof LocationsPasoRoblesRoute
+  '/locations/pismo-beach': typeof LocationsPismoBeachRoute
   '/locations/san-luis-obispo': typeof LocationsSanLuisObispoRoute
+  '/locations/shell-beach': typeof LocationsShellBeachRoute
   '/locations/templeton': typeof LocationsTempletonRoute
   '/services_/backup-dr': typeof ServicesBackupDrRouteWithChildren
   '/services_/cloud': typeof ServicesCloudRoute
@@ -720,10 +756,14 @@ export interface FileRouteTypes {
     | '/locations/atascadero'
     | '/locations/avila-beach'
     | '/locations/cayucos'
+    | '/locations/grover-beach'
     | '/locations/morro-bay'
     | '/locations/nipomo'
+    | '/locations/oceano'
     | '/locations/paso-robles'
+    | '/locations/pismo-beach'
     | '/locations/san-luis-obispo'
+    | '/locations/shell-beach'
     | '/locations/templeton'
     | '/services/backup-dr'
     | '/services/cloud'
@@ -793,10 +833,14 @@ export interface FileRouteTypes {
     | '/locations/atascadero'
     | '/locations/avila-beach'
     | '/locations/cayucos'
+    | '/locations/grover-beach'
     | '/locations/morro-bay'
     | '/locations/nipomo'
+    | '/locations/oceano'
     | '/locations/paso-robles'
+    | '/locations/pismo-beach'
     | '/locations/san-luis-obispo'
+    | '/locations/shell-beach'
     | '/locations/templeton'
     | '/services/backup-dr'
     | '/services/cloud'
@@ -866,10 +910,14 @@ export interface FileRouteTypes {
     | '/locations/atascadero'
     | '/locations/avila-beach'
     | '/locations/cayucos'
+    | '/locations/grover-beach'
     | '/locations/morro-bay'
     | '/locations/nipomo'
+    | '/locations/oceano'
     | '/locations/paso-robles'
+    | '/locations/pismo-beach'
     | '/locations/san-luis-obispo'
+    | '/locations/shell-beach'
     | '/locations/templeton'
     | '/services_/backup-dr'
     | '/services_/cloud'
@@ -940,10 +988,14 @@ export interface RootRouteChildren {
   LocationsAtascaderoRoute: typeof LocationsAtascaderoRoute
   LocationsAvilaBeachRoute: typeof LocationsAvilaBeachRoute
   LocationsCayucosRoute: typeof LocationsCayucosRoute
+  LocationsGroverBeachRoute: typeof LocationsGroverBeachRoute
   LocationsMorroBayRoute: typeof LocationsMorroBayRoute
   LocationsNipomoRoute: typeof LocationsNipomoRoute
+  LocationsOceanoRoute: typeof LocationsOceanoRoute
   LocationsPasoRoblesRoute: typeof LocationsPasoRoblesRoute
+  LocationsPismoBeachRoute: typeof LocationsPismoBeachRoute
   LocationsSanLuisObispoRoute: typeof LocationsSanLuisObispoRoute
+  LocationsShellBeachRoute: typeof LocationsShellBeachRoute
   LocationsTempletonRoute: typeof LocationsTempletonRoute
   ServicesBackupDrRoute: typeof ServicesBackupDrRouteWithChildren
   ServicesCloudRoute: typeof ServicesCloudRoute
@@ -1339,6 +1391,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsCayucosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/grover-beach': {
+      id: '/locations/grover-beach'
+      path: '/locations/grover-beach'
+      fullPath: '/locations/grover-beach'
+      preLoaderRoute: typeof LocationsGroverBeachRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/morro-bay': {
       id: '/locations/morro-bay'
       path: '/locations/morro-bay'
@@ -1353,6 +1412,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsNipomoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/oceano': {
+      id: '/locations/oceano'
+      path: '/locations/oceano'
+      fullPath: '/locations/oceano'
+      preLoaderRoute: typeof LocationsOceanoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/paso-robles': {
       id: '/locations/paso-robles'
       path: '/locations/paso-robles'
@@ -1360,11 +1426,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsPasoRoblesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/pismo-beach': {
+      id: '/locations/pismo-beach'
+      path: '/locations/pismo-beach'
+      fullPath: '/locations/pismo-beach'
+      preLoaderRoute: typeof LocationsPismoBeachRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/san-luis-obispo': {
       id: '/locations/san-luis-obispo'
       path: '/locations/san-luis-obispo'
       fullPath: '/locations/san-luis-obispo'
       preLoaderRoute: typeof LocationsSanLuisObispoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/shell-beach': {
+      id: '/locations/shell-beach'
+      path: '/locations/shell-beach'
+      fullPath: '/locations/shell-beach'
+      preLoaderRoute: typeof LocationsShellBeachRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/locations/templeton': {
@@ -1527,10 +1607,14 @@ const rootRouteChildren: RootRouteChildren = {
   LocationsAtascaderoRoute: LocationsAtascaderoRoute,
   LocationsAvilaBeachRoute: LocationsAvilaBeachRoute,
   LocationsCayucosRoute: LocationsCayucosRoute,
+  LocationsGroverBeachRoute: LocationsGroverBeachRoute,
   LocationsMorroBayRoute: LocationsMorroBayRoute,
   LocationsNipomoRoute: LocationsNipomoRoute,
+  LocationsOceanoRoute: LocationsOceanoRoute,
   LocationsPasoRoblesRoute: LocationsPasoRoblesRoute,
+  LocationsPismoBeachRoute: LocationsPismoBeachRoute,
   LocationsSanLuisObispoRoute: LocationsSanLuisObispoRoute,
+  LocationsShellBeachRoute: LocationsShellBeachRoute,
   LocationsTempletonRoute: LocationsTempletonRoute,
   ServicesBackupDrRoute: ServicesBackupDrRouteWithChildren,
   ServicesCloudRoute: ServicesCloudRoute,
