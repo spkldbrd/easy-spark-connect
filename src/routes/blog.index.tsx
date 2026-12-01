@@ -28,7 +28,7 @@ export const Route = createFileRoute("/blog/")({
     <SiteShell overDark={false}>
       <div className="mx-auto max-w-3xl px-6 py-32 text-center">
         <h1 className="text-3xl font-semibold">Couldn't load the blog</h1>
-        <p className="mt-4 text-muted-foreground">{error.message}</p>
+        <p className="mt-4 text-muted-foreground">{error instanceof Error ? error.message : String(error)}</p>
       </div>
     </SiteShell>
   ),
